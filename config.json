@@ -1,0 +1,145 @@
+{
+ "top_title": "SA・PAポチ｜高速道路のサービスエリア・パーキングエリアの駐車台数と設備",
+ "site_title": "SA・PAポチ",
+ "site_tagline": "高速道路のSA・PAの駐車台数・設備・営業時間を、路線と県で",
+ "site_description": "NEXCO東日本・中日本・西日本のサービスエリア・パーキングエリアの駐車台数（大型・小型）、トイレの数、ガソリンスタンド、EV急速充電の口数、店舗の営業時間を、路線別・都道府県別にまとめた非公式サイト。",
+ "site_url": "https://sapa.netaful.jp/",
+ "site_accent": "#2F6B3A",
+ "site_accent_dark": "#8FCB9B",
+ "ga_measurement_id": "",
+ "adsense_client_id": "",
+ "adsense_ad_slot": "",
+ "feed_days": 7,
+ "feed_max_items": 20,
+ "crawl": {
+  "user_agent": "SapaPochi/1.0 (+https://sapa.netaful.jp/)",
+  "request_interval_seconds": 8,
+  "list_detail_cap": 40,
+  "detail_cap": 400,
+  "refresh_days": 25,
+  "drop_ratio": 0.8,
+  "max_unreadable_ratio": 0.3,
+  "min_hours_between_runs": {
+   "list": 20,
+   "detail": 240
+  }
+ },
+ "related_sites": [
+  {
+   "name": "キャンペーンポチ",
+   "desc": "チェーンのキャンペーン",
+   "url": "https://campaign.netaful.jp/"
+  },
+  {
+   "name": "セールカレンダーポチ",
+   "desc": "通販セールとお得な日",
+   "url": "https://sale.netaful.jp/"
+  },
+  {
+   "name": "電書ポチ",
+   "desc": "Kindle本セール",
+   "url": "https://book.netaful.jp/"
+  },
+  {
+   "name": "家電ポチ",
+   "desc": "ガジェット・家電セール",
+   "url": "https://kaden.netaful.jp/"
+  },
+  {
+   "name": "林檎ポチ",
+   "desc": "Apple整備済製品",
+   "url": "https://apple.netaful.jp/"
+  },
+  {
+   "name": "漫画ポチ",
+   "desc": "Webマンガ横断検索",
+   "url": "https://manga.netaful.jp/"
+  },
+  {
+   "name": "マンガ新刊ポチ",
+   "desc": "コミック新刊の発売日をまとめて",
+   "url": "https://shinkan.netaful.jp/"
+  },
+  {
+   "name": "コンビニポチ",
+   "desc": "コンビニ新商品アーカイブ",
+   "url": "https://conbini.netaful.jp/"
+  },
+  {
+   "name": "ファストフードポチ",
+   "desc": "ファストフード限定メニュー",
+   "url": "https://fastfood.netaful.jp/"
+  },
+  {
+   "name": "カフェポチ",
+   "desc": "カフェの季節限定メニュー",
+   "url": "https://cafe.netaful.jp/"
+  },
+  {
+   "name": "回転寿司ポチ",
+   "desc": "回転寿司の期間限定ネタ",
+   "url": "https://sushi.netaful.jp/"
+  },
+  {
+   "name": "カップ麺ポチ",
+   "desc": "カップ麺の新商品",
+   "url": "https://cupmen.netaful.jp/"
+  },
+  {
+   "name": "ファミレスポチ",
+   "desc": "ファミレスの期間限定フェア",
+   "url": "https://famires.netaful.jp/"
+  },
+  {
+   "name": "ホテルポチ",
+   "desc": "空室ホテルを安い順に検索",
+   "url": "https://hotel.netaful.jp/"
+  },
+  {
+   "name": "温泉宿ポチ",
+   "desc": "温泉地の空室を、すぐ探す",
+   "url": "https://onsen.netaful.jp/"
+  },
+  {
+   "name": "離島宿ポチ",
+   "desc": "島の空室を、すぐ探す",
+   "url": "https://ritou.netaful.jp/"
+  },
+  {
+   "name": "道の駅ポチ",
+   "desc": "道の駅の駐車場と設備",
+   "url": "https://michinoeki.netaful.jp/"
+  },
+  {
+   "name": "新発売ポチ",
+   "desc": "新商品を発売日でまとめて",
+   "url": "https://shinhatsubai.netaful.jp/"
+  },
+  {
+   "name": "ニュースポチ",
+   "desc": "ブログの新着をまとめて",
+   "url": "https://news.netaful.jp/"
+  },
+  {
+   "name": "100均ポチ",
+   "desc": "ダイソーの新商品",
+   "url": "https://100kin.netaful.jp/"
+  },
+  {
+   "name": "ガチャポチ",
+   "desc": "ガチャの新作",
+   "url": "https://gacha.netaful.jp/"
+  },
+  {
+   "name": "展覧会ポチ",
+   "desc": "展覧会の会期",
+   "url": "https://tenrankai.netaful.jp/"
+  }
+ ],
+ "about": [
+  "NEXCO東日本・NEXCO中日本・NEXCO西日本の公式サイトに載っている、高速道路のサービスエリア（SA）・パーキングエリア（PA）の事実を、路線別・都道府県別に探せるようにまとめています。各社の一覧は週に1回、各SA・PAのページは月に1回確認しています。",
+  "載せているのは、駐車台数（大型・小型・兼用・二輪・トレーラー・障がい者用）、トイレの数、設備の有無、EV急速充電の口数、ガソリンスタンドの銘柄と営業時間、店舗の営業時間、住所、一般道から入れる出入口の有無と、各社の公式ページへのリンクだけです。公式の説明文・写真・メニューは載せていません。",
+  "営業時間や設備は、改装・工事・年末年始などで変わることがあります。お出かけの前に、必ず各社の公式ページで最新の情報をご確認ください。",
+  "当サイトはNEXCO各社とは関係のない非公式サイトです。掲載内容についてのお問い合わせを各社へなさらないようお願いします。"
+ ]
+}

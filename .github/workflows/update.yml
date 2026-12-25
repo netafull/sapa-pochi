@@ -1,0 +1,120 @@
+# SA・PAポチの更新ワークフロー。取得 → テスト → サイト生成 → 差分があればコミットして push → 通知。
+#
+# 定期実行は GitHub の schedule を使わず、Google Cloud Scheduler から workflow_dispatch API を叩く前提
+# (姉妹サイトと同じ。GitHub の schedule は負荷が高いとスキップ・大幅な遅延が実測されているため)。
+# ジョブは2本を想定(どちらも未作成。作成は所有者の作業):
+#   sapa-pochi-list   毎週月曜 06:10 JST  inputs: {"mode": "list"}
+#                     Asia/Tokyo なら cron "10 6 * * 1"、UTC なら "10 21 * * 0"(日曜21:10 UTC = 月曜06:10 JST)
+#   sapa-pochi-detail 毎月2日 03:10 JST    inputs: {"mode": "detail"}
+#                     Asia/Tokyo なら cron "10 3 2 * *"、UTC なら "10 18 1 * *"
+#   API: POST https://api.github.com/repos/netafull/sapa-pochi/actions/workflows/update.yml/dispatches
+#        body {"ref": "main", "inputs": {"mode": "list"}}
+#
+# 公式サイトへのリクエスト(会社ごとに間隔8秒以上。3社は別ホストなので並行):
+#   list   各社の一覧(東日本1・中日本1＋名称検索7前後・西日本1)＋robots.txt＋差分の個別ページ(会社ごとに最大40)
+#   detail 一覧＋前回から25日以上たった個別ページ全件(東日本約333・中日本約210・西日本約310、合計約860)。
+#          1社あたり最大約335回×8秒 ≒ 45分。3社並行なので全体も約45分。
+# 403・429・チャレンジ画面が出た会社はその場で止まり、回避しない。全社が失敗したときだけ crawl.py が失敗で終わる。
+#
+# 重複起動対策は3重:
+#   1. concurrency(同時に2本は走らない。後から来たほうは待つ)
+#   2. crawl.py が「同じモードの前回成功から min_hours_between_runs(list 20時間・detail 240時間)以内」なら何もせず正常終了
+#   3. push が競合したとき、先に入ったのが同じ日の同じモードの bot 更新だけなら正常終了
+name: update
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "list(週1・一覧の差分)か detail(月1・個別ページの読み直し)"
+        required: true
+        default: list
+        type: choice
+        options: [list, detail]
+      force:
+        description: "重複起動の判定を無視する(手動で再実行するときだけ)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    # detail は約45分。余裕を見て120分
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - uses: actions/setup-python@0b93645e9fea7318ecaed2b359559ac225c90a2b # v5.3.0
+        with:
+          python-version: "3.12"
+
+      - name: SA・PAを取得
+        env:
+          MODE: ${{ inputs.mode }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          set -euo pipefail
+          extra=""
+          if [ "$FORCE" = "true" ]; then extra="--force"; fi
+          python3 scripts/crawl.py --mode "$MODE" $extra
+
+      - name: テスト
+        run: python3 -m unittest discover -s tests
+
+      - name: サイトを生成
+        run: python3 scripts/generate_site.py
+
+      - name: コミットしてプッシュ
+        env:
+          MODE: ${{ inputs.mode }}
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain data/sapa data/status.json data/slugs.json docs)" ]; then
+            echo "変更なし"
+            exit 0
+          fi
+          today="$(TZ=Asia/Tokyo date +%Y-%m-%d)"
+          msg="Update data ($MODE, $today)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # data/run_summary.json は通知用で .gitignore 済み
+          git add data/sapa data/status.json data/slugs.json docs
+          if git grep -qE '^(<<<<<<<|>>>>>>>)' -- data/ docs/; then
+            echo "::error::コンフリクトマーカーを検出したため中止します"
+            exit 1
+          fi
+          git commit -m "$msg"
+          if ! git push; then
+            git fetch --quiet origin "$GITHUB_REF"
+            ahead="$(git log --format='%an %s' HEAD~1..FETCH_HEAD)"
+            others="$(printf '%s\n' "$ahead" | grep -vxF "github-actions[bot] $msg" || true)"
+            if [ -n "$ahead" ] && [ -z "$others" ]; then
+              echo "::notice::同じ日の同じ更新（$msg）が先に push 済みのため、重複実行としてスキップしました"
+              exit 0
+            fi
+            echo "::error::push に失敗しました。リモートに当日の更新以外のコミットがあるか、push 自体ができません"
+            exit 1
+          fi
+
+      # 通知の一時停止スイッチ。リポジトリ変数 NTFY_PAUSED を "true" にすると通知ステップを飛ばす。
+      #   停止: gh variable set NTFY_PAUSED --body true  -R netafull/sapa-pochi
+      #   再開: gh variable delete NTFY_PAUSED          -R netafull/sapa-pochi
+      - name: 新しいSA・PA・止まった会社を通知
+        if: success() && vars.NTFY_PAUSED != 'true'
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python3 scripts/notify.py --summary
+
+      - name: 失敗を通知
+        if: failure() && vars.NTFY_PAUSED != 'true'
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python3 scripts/notify.py --failure
