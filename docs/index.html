@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SA・PAポチ｜高速道路のサービスエリア・パーキングエリアの駐車台数と設備</title>
+<meta name="description" content="NEXCO東日本・中日本・西日本のサービスエリア・パーキングエリアの駐車台数（大型・小型）、トイレの数、ガソリンスタンド、EV急速充電の口数、店舗の営業時間を、路線別・都道府県別にまとめた非公式サイト。">
+<link rel="canonical" href="https://sapa.netaful.jp/">
+
+
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="SA・PAポチ｜高速道路のサービスエリア・パーキングエリアの駐車台数と設備">
+<meta property="og:description" content="NEXCO東日本・中日本・西日本のサービスエリア・パーキングエリアの駐車台数（大型・小型）、トイレの数、ガソリンスタンド、EV急速充電の口数、店舗の営業時間を、路線別・都道府県別にまとめた非公式サイト。">
+<meta property="og:url" content="https://sapa.netaful.jp/">
+<meta property="og:site_name" content="SA・PAポチ">
+<meta property="og:locale" content="ja_JP">
+
+<style>
+:root { --bg: #f8f7f6; --card: #ffffff; --text: #1f1d1d; --muted: #66605f; --accent: #2F6B3A; --line: #e6e1df; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #151313; --card: #1f1c1c; --text: #ece8e7; --muted: #a39b99; --line: #393433; --accent: #8FCB9B; }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--text); font-family: "Hiragino Sans", "Noto Sans JP", sans-serif; line-height: 1.6; }
+a { color: inherit; }
+header { padding: 24px 16px 12px; max-width: 980px; margin: 0 auto; }
+header h1 a, header .site-title a { text-decoration: none; font-size: 22px; display: inline-flex; align-items: center; gap: 8px; }
+header h1 img, header .site-title img { width: 44px; height: 44px; }
+header .site-title { font-size: 2em; font-weight: 700; }
+header p { color: var(--muted); font-size: 13px; margin-top: 4px; }
+nav.gnav { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+nav.gnav a { text-decoration: none; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--line);
+  background: var(--card); font-size: 13px; }
+nav.gnav a:hover { border-color: var(--accent); }
+nav.crumbs { font-size: 12px; color: var(--muted); margin-top: 8px; }
+nav.crumbs a { text-decoration: none; color: var(--accent); }
+.sites { margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap; align-items: baseline; }
+.sites .lbl { font-size: 12px; color: var(--muted); }
+.sites a { font-size: 12px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line);
+  background: var(--card); text-decoration: none; }
+main { max-width: 980px; margin: 0 auto; padding: 8px 16px 48px; }
+h2, h1.pt { font-size: 18px; padding-left: 10px; border-left: 4px solid var(--accent); margin: 24px 0 12px; }
+.lead { color: var(--muted); font-size: 13px; margin: 4px 0 10px; }
+.grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.item { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px;
+  text-decoration: none; }
+.item:hover { border-color: var(--accent); }
+.item .mu { font-size: 12px; color: var(--muted); }
+.item .t { font-size: 15px; font-weight: 600; margin-top: 2px; display: -webkit-box; -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical; overflow: hidden; }
+.item .p { margin-top: 6px; font-size: 13px; }
+.b { display: inline-block; font-size: 11px; font-weight: 700; padding: 1px 8px; border-radius: 999px; margin-right: 6px;
+  vertical-align: 1px; border: 1px solid var(--accent); color: var(--accent); }
+.b.last { background: var(--accent); color: #fff; }
+.b.end { border-color: var(--line); color: var(--muted); }
+@media (prefers-color-scheme: dark) { .b.last { color: #151313; } }
+.tag { font-size: 11px; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; margin-left: 4px; }
+.more { margin: 14px 0; font-size: 14px; }
+.more a { color: var(--accent); }
+.monthlist { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.monthlist a { text-decoration: none; padding: 8px 12px; background: var(--card); border: 1px solid var(--line);
+  border-radius: 8px; font-size: 13px; }
+.monthlist a:hover { border-color: var(--accent); }
+.monthlist .n { color: var(--muted); font-size: 12px; margin-left: 6px; }
+.tablewrap { overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+table.list { width: 100%; border-collapse: collapse; font-size: 13px; }
+table.list th, table.list td { border-bottom: 1px solid var(--line); text-align: left; padding: 7px 8px; vertical-align: top; }
+table.list th { color: var(--muted); font-weight: 500; white-space: nowrap; background: var(--bg); }
+table.list td.d { white-space: nowrap; }
+table.list a { color: var(--accent); text-decoration: none; }
+.detail { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; margin-top: 12px; }
+.detail h1 { font-size: 21px; line-height: 1.45; }
+.detail .mu { font-size: 14px; color: var(--muted); margin-bottom: 6px; }
+.detail .mu a { color: var(--accent); }
+.detail h2 { margin: 18px 0 6px; font-size: 15px; padding: 0; border: 0; }
+.detail table.facts { border-collapse: collapse; font-size: 14px; margin-top: 12px; width: 100%; }
+.detail table.facts th, .detail table.facts td { border-bottom: 1px solid var(--line); text-align: left; padding: 8px 4px;
+  vertical-align: top; }
+.detail table.facts th { color: var(--muted); font-weight: 500; width: 7.5em; white-space: nowrap; }
+.detail .note { font-size: 12px; color: var(--muted); margin-top: 8px; }
+.detail a { color: var(--accent); }
+.official { display: inline-block; margin-top: 14px; padding: 9px 18px; border-radius: 8px; border: 1px solid var(--accent);
+  text-decoration: none; font-size: 14px; }
+.searchbox { margin: 12px 0; }
+.searchbox input { width: 100%; font-size: 15px; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--card); color: var(--text); font-family: inherit; }
+.filters { display: flex; gap: 12px; flex-wrap: wrap; font-size: 13px; margin: 6px 0; }
+.filters select { font-size: 13px; padding: 4px 6px; border-radius: 6px; border: 1px solid var(--line); background: var(--card);
+  color: var(--text); }
+#search-status { font-size: 12px; color: var(--muted); margin: 6px 0; }
+.about-body p { margin-top: 10px; font-size: 14px; }
+.about-body a { color: var(--accent); }
+.about { max-width: 980px; margin: 40px auto 0; padding: 20px 16px 0; border-top: 1px solid var(--line);
+  color: var(--muted); font-size: 13px; line-height: 1.9; }
+.about h2 { font-size: 14px; border-left-width: 3px; margin-bottom: 8px; color: var(--text); }
+.about a { color: var(--accent); }
+.empty { color: var(--muted); font-size: 14px; padding: 12px 0; }
+footer { max-width: 980px; margin: 0 auto; padding: 16px; color: var(--muted); font-size: 12px; border-top: 1px solid var(--line); }
+footer a { color: inherit; }
+/* 手動のAdSense広告枠。設定が空の間は何も出力しない(width:100%必須、未充填は畳む) */
+.ad-slot { width: 100%; max-width: 960px; margin: 16px auto; background: var(--card); border: 1px solid var(--line);
+  border-radius: 10px; padding: 12px; text-align: center; }
+.ad-slot:has(ins[data-ad-status="unfilled"]) { display: none; }
+.grid > .ad-slot { max-width: none; margin: 0; }
+
+.roadlist { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.roadlist a { display: flex; justify-content: space-between; gap: 8px; text-decoration: none; padding: 9px 12px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 8px; font-size: 14px; }
+.roadlist a:hover { border-color: var(--accent); }
+.roadlist .n, .monthlist .n { color: var(--muted); font-size: 12px; white-space: nowrap; }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.chip { font-size: 11px; padding: 1px 7px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+.chip.on { border-color: var(--accent); color: var(--accent); }
+.sides { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); margin-top: 12px; }
+.side { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+.side h2 { margin: 0 0 6px; font-size: 17px; }
+.side .to { font-size: 13px; color: var(--muted); }
+.park { display: flex; gap: 14px; flex-wrap: wrap; margin: 10px 0 4px; }
+.park div { min-width: 64px; }
+.park .num { font-size: 26px; font-weight: 700; line-height: 1.1; }
+.park .lb { font-size: 11px; color: var(--muted); }
+table.facts { border-collapse: collapse; font-size: 14px; margin-top: 10px; width: 100%; }
+table.facts th, table.facts td { border-bottom: 1px solid var(--line); text-align: left; padding: 7px 4px; vertical-align: top; }
+table.facts th { color: var(--muted); font-weight: 500; width: 7.5em; white-space: nowrap; }
+.side .src { font-size: 12px; color: var(--muted); margin-top: 10px; }
+.side a { color: var(--accent); }
+.note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+.fac-head { margin-top: 12px; }
+.fac-head h1 { font-size: 22px; }
+.fac-head .mu { font-size: 13px; color: var(--muted); }
+.fac-head .mu a { color: var(--accent); }
+td.num, th.num { text-align: right; white-space: nowrap; }
+</style>
+
+</head>
+<body>
+<header>
+<h1><a href="/">SA・PAポチ</a></h1>
+<p>高速道路のSA・PAの駐車台数・設備・営業時間を、路線と県で</p>
+<nav class="gnav"><a href="/">路線から探す</a><a href="/pref/">都道府県から探す</a><a href="/search/">検索</a><a href="/about/">このサイトについて</a></nav>
+</header>
+
+<main>
+<form class="searchbox" action="/search/" role="search"><input id="search-input" name="q" type="search" placeholder="SA・PA名・路線名・都道府県で検索（例: 海老名、東北道、静岡）"></form><p class="lead">NEXCO東日本・中日本・西日本のSA・PA 447か所（上り・下りは1ページにまとめています）。駐車台数・トイレの数・ガソリンスタンド・EV急速充電・店舗の営業時間を、各社の公式ページから集めています。</p><h2>NEXCO東日本の路線</h2><div class="roadlist"><a href="/doo/">道央自動車道<span class="n">16か所</span></a>
+<a href="/sasson/">札樽自動車道<span class="n">1か所</span></a>
+<a href="/doto/">道東自動車道<span class="n">5か所</span></a>
+<a href="/tohoku/">東北自動車道<span class="n">41か所</span></a>
+<a href="/hachinohe/">八戸自動車道<span class="n">3か所</span></a>
+<a href="/akita/">秋田自動車道<span class="n">6か所</span></a>
+<a href="/yamagata/">山形自動車道<span class="n">5か所</span></a>
+<a href="/tohoku-chuo/">東北中央自動車道<span class="n">2か所</span></a>
+<a href="/nihonkai-tohoku/">日本海東北自動車道<span class="n">1か所</span></a>
+<a href="/banetsu/">磐越自動車道<span class="n">11か所</span></a>
+<a href="/joban/">常磐自動車道<span class="n">15か所</span></a>
+<a href="/kitakanto/">北関東自動車道<span class="n">5か所</span></a>
+<a href="/kanetsu/">関越自動車道<span class="n">16か所</span></a>
+<a href="/joshinetsu/">上信越自動車道<span class="n">11か所</span></a>
+<a href="/higashikanto/">東関東自動車道<span class="n">4か所</span></a>
+<a href="/keiyo/">京葉道路<span class="n">2か所</span></a>
+<a href="/chiba-togane/">千葉東金道路<span class="n">1か所</span></a>
+<a href="/tateyama/">館山自動車道<span class="n">2か所</span></a>
+<a href="/aqualine/">東京湾アクアライン<span class="n">1か所</span></a>
+<a href="/gaikan/">東京外環自動車道<span class="n">1か所</span></a>
+<a href="/kenodo/">圏央道<span class="n">5か所</span></a>
+<a href="/daisan-keihin/">第三京浜道路<span class="n">2か所</span></a>
+<a href="/yokohama-shindo/">横浜新道<span class="n">1か所</span></a>
+<a href="/yokoyoko/">横浜横須賀道路<span class="n">1か所</span></a>
+<a href="/nagano/">長野自動車道<span class="n">2か所</span></a>
+<a href="/hokuriku/">北陸自動車道<span class="n">9か所</span></a></div>
+<h2>NEXCO中日本の路線</h2><div class="roadlist"><a href="/kenodo/">圏央道<span class="n">1か所</span></a>
+<a href="/tomei/">東名高速道路<span class="n">23か所</span></a>
+<a href="/shin-tomei/">新東名高速道路<span class="n">9か所</span></a>
+<a href="/odawara-atsugi/">小田原厚木道路<span class="n">3か所</span></a>
+<a href="/seisho-bypass/">西湘バイパス<span class="n">2か所</span></a>
+<a href="/chuo/">中央自動車道<span class="n">21か所</span></a>
+<a href="/nagano/">長野自動車道<span class="n">2か所</span></a>
+<a href="/chubu-odan/">中部横断自動車道<span class="n">1か所</span></a>
+<a href="/hokuriku/">北陸自動車道<span class="n">17か所</span></a>
+<a href="/tokai-hokuriku/">東海北陸自動車道<span class="n">11か所</span></a>
+<a href="/tokai-kanjo/">東海環状自動車道<span class="n">6か所</span></a>
+<a href="/isewangan/">伊勢湾岸自動車道<span class="n">2か所</span></a>
+<a href="/higashi-meihan/">東名阪自動車道<span class="n">3か所</span></a>
+<a href="/ise/">伊勢自動車道<span class="n">3か所</span></a>
+<a href="/kisei/">紀勢自動車道<span class="n">1か所</span></a>
+<a href="/meishin/">名神高速道路<span class="n">6か所</span></a>
+<a href="/shin-meishin/">新名神高速道路<span class="n">2か所</span></a>
+<a href="/maizuru-wakasa/">舞鶴若狭自動車道<span class="n">1か所</span></a></div>
+<h2>NEXCO西日本の路線</h2><div class="roadlist"><a href="/meishin/">名神高速道路<span class="n">6か所</span></a>
+<a href="/shin-meishin/">新名神高速道路<span class="n">3か所</span></a>
+<a href="/maizuru-wakasa/">舞鶴若狭自動車道<span class="n">6か所</span></a>
+<a href="/kyoto-jukan/">京都縦貫自動車道<span class="n">3か所</span></a>
+<a href="/daini-keihan/">第二京阪道路<span class="n">1か所</span></a>
+<a href="/nishi-meihan/">西名阪自動車道<span class="n">2か所</span></a>
+<a href="/kinki/">近畿自動車道<span class="n">2か所</span></a>
+<a href="/hanwa/">阪和自動車道<span class="n">3か所</span></a>
+<a href="/yuasa-gobo/">湯浅御坊道路<span class="n">1か所</span></a>
+<a href="/daini-shinmei/">第二神明道路<span class="n">3か所</span></a>
+<a href="/himeji-bypass/">姫路バイパス<span class="n">1か所</span></a>
+<a href="/chugoku/">中国自動車道<span class="n">30か所</span></a>
+<a href="/sanyo/">山陽自動車道<span class="n">22か所</span></a>
+<a href="/okayama/">岡山自動車道<span class="n">2か所</span></a>
+<a href="/yonago/">米子自動車道<span class="n">3か所</span></a>
+<a href="/sanin/">山陰自動車道<span class="n">1か所</span></a>
+<a href="/matsue/">松江自動車道<span class="n">1か所</span></a>
+<a href="/hamada/">浜田自動車道<span class="n">2か所</span></a>
+<a href="/hiroshima/">広島自動車道<span class="n">1か所</span></a>
+<a href="/kanmon/">関門自動車道<span class="n">2か所</span></a>
+<a href="/takamatsu/">高松自動車道<span class="n">5か所</span></a>
+<a href="/tokushima/">徳島自動車道<span class="n">5か所</span></a>
+<a href="/matsuyama/">松山自動車道<span class="n">6か所</span></a>
+<a href="/kochi/">高知自動車道<span class="n">4か所</span></a>
+<a href="/kyushu/">九州自動車道<span class="n">19か所</span></a>
+<a href="/nagasaki/">長崎自動車道<span class="n">8か所</span></a>
+<a href="/oita/">大分自動車道<span class="n">7か所</span></a>
+<a href="/higashi-kyushu/">東九州自動車道<span class="n">8か所</span></a>
+<a href="/miyazaki/">宮崎自動車道<span class="n">4か所</span></a>
+<a href="/minami-kyushu-nishimawari/">南九州西回り自動車道<span class="n">1か所</span></a>
+<a href="/okinawa/">沖縄自動車道<span class="n">2か所</span></a></div><h2>都道府県から探す</h2><div class="monthlist"><a href="/pref/hokkaido/">北海道</a>
+<a href="/pref/aomori/">青森県</a>
+<a href="/pref/iwate/">岩手県</a>
+<a href="/pref/miyagi/">宮城県</a>
+<a href="/pref/akita/">秋田県</a>
+<a href="/pref/yamagata/">山形県</a>
+<a href="/pref/fukushima/">福島県</a>
+<a href="/pref/ibaraki/">茨城県</a>
+<a href="/pref/tochigi/">栃木県</a>
+<a href="/pref/gunma/">群馬県</a>
+<a href="/pref/saitama/">埼玉県</a>
+<a href="/pref/chiba/">千葉県</a>
+<a href="/pref/tokyo/">東京都</a>
+<a href="/pref/kanagawa/">神奈川県</a>
+<a href="/pref/niigata/">新潟県</a>
+<a href="/pref/toyama/">富山県</a>
+<a href="/pref/ishikawa/">石川県</a>
+<a href="/pref/fukui/">福井県</a>
+<a href="/pref/yamanashi/">山梨県</a>
+<a href="/pref/nagano/">長野県</a>
+<a href="/pref/gifu/">岐阜県</a>
+<a href="/pref/shizuoka/">静岡県</a>
+<a href="/pref/aichi/">愛知県</a>
+<a href="/pref/mie/">三重県</a>
+<a href="/pref/shiga/">滋賀県</a>
+<a href="/pref/kyoto/">京都府</a>
+<a href="/pref/osaka/">大阪府</a>
+<a href="/pref/hyogo/">兵庫県</a>
+<a href="/pref/nara/">奈良県</a>
+<a href="/pref/wakayama/">和歌山県</a>
+<a href="/pref/tottori/">鳥取県</a>
+<a href="/pref/shimane/">島根県</a>
+<a href="/pref/okayama/">岡山県</a>
+<a href="/pref/hiroshima/">広島県</a>
+<a href="/pref/yamaguchi/">山口県</a>
+<a href="/pref/tokushima/">徳島県</a>
+<a href="/pref/kagawa/">香川県</a>
+<a href="/pref/ehime/">愛媛県</a>
+<a href="/pref/kochi/">高知県</a>
+<a href="/pref/fukuoka/">福岡県</a>
+<a href="/pref/saga/">佐賀県</a>
+<a href="/pref/nagasaki/">長崎県</a>
+<a href="/pref/kumamoto/">熊本県</a>
+<a href="/pref/oita/">大分県</a>
+<a href="/pref/miyazaki/">宮崎県</a>
+<a href="/pref/kagoshima/">鹿児島県</a>
+<a href="/pref/okinawa/">沖縄県</a></div><section class="about"><h2>SA・PAポチについて</h2>
+<p>NEXCO東日本・NEXCO中日本・NEXCO西日本の公式サイトに載っている、高速道路のサービスエリア（SA）・パーキングエリア（PA）の事実を、路線別・都道府県別に探せるようにまとめています。各社の一覧は週に1回、各SA・PAのページは月に1回確認しています。</p>
+<p>載せているのは、駐車台数（大型・小型・兼用・二輪・トレーラー・障がい者用）、トイレの数、設備の有無、EV急速充電の口数、ガソリンスタンドの銘柄と営業時間、店舗の営業時間、住所、一般道から入れる出入口の有無と、各社の公式ページへのリンクだけです。公式の説明文・写真・メニューは載せていません。</p>
+<p>営業時間や設備は、改装・工事・年末年始などで変わることがあります。お出かけの前に、必ず各社の公式ページで最新の情報をご確認ください。</p>
+<p>当サイトはNEXCO各社とは関係のない非公式サイトです。掲載内容についてのお問い合わせを各社へなさらないようお願いします。</p>
+<p><a href="/about/">詳しく</a></p></section>
+</main>
+<footer>
+駐車台数・設備・営業時間は、NEXCO各社の公式ページから取得した時点のものです。改装・工事・年末年始などで変わることがあります。お出かけの前に必ず公式ページでご確認ください。
+当サイトはNEXCO東日本・中日本・西日本とは関係のない非公式サイトです。
+
+｜ <a href="/about/">このサイトについて</a>
+<nav class="sites"><span class="lbl">関連サイト</span>
+<a href="https://campaign.netaful.jp/">キャンペーンポチ<span class="lbl"> チェーンのキャンペーン</span></a>
+<a href="https://sale.netaful.jp/">セールカレンダーポチ<span class="lbl"> 通販セールとお得な日</span></a>
+<a href="https://book.netaful.jp/">電書ポチ<span class="lbl"> Kindle本セール</span></a>
+<a href="https://kaden.netaful.jp/">家電ポチ<span class="lbl"> ガジェット・家電セール</span></a>
+<a href="https://apple.netaful.jp/">林檎ポチ<span class="lbl"> Apple整備済製品</span></a>
+<a href="https://manga.netaful.jp/">漫画ポチ<span class="lbl"> Webマンガ横断検索</span></a>
+<a href="https://shinkan.netaful.jp/">マンガ新刊ポチ<span class="lbl"> コミック新刊の発売日をまとめて</span></a>
+<a href="https://conbini.netaful.jp/">コンビニポチ<span class="lbl"> コンビニ新商品アーカイブ</span></a>
+<a href="https://fastfood.netaful.jp/">ファストフードポチ<span class="lbl"> ファストフード限定メニュー</span></a>
+<a href="https://cafe.netaful.jp/">カフェポチ<span class="lbl"> カフェの季節限定メニュー</span></a>
+<a href="https://sushi.netaful.jp/">回転寿司ポチ<span class="lbl"> 回転寿司の期間限定ネタ</span></a>
+<a href="https://cupmen.netaful.jp/">カップ麺ポチ<span class="lbl"> カップ麺の新商品</span></a>
+<a href="https://famires.netaful.jp/">ファミレスポチ<span class="lbl"> ファミレスの期間限定フェア</span></a>
+<a href="https://hotel.netaful.jp/">ホテルポチ<span class="lbl"> 空室ホテルを安い順に検索</span></a>
+<a href="https://onsen.netaful.jp/">温泉宿ポチ<span class="lbl"> 温泉地の空室を、すぐ探す</span></a>
+<a href="https://ritou.netaful.jp/">離島宿ポチ<span class="lbl"> 島の空室を、すぐ探す</span></a>
+<a href="https://michinoeki.netaful.jp/">道の駅ポチ<span class="lbl"> 道の駅の駐車場と設備</span></a>
+<a href="https://shinhatsubai.netaful.jp/">新発売ポチ<span class="lbl"> 新商品を発売日でまとめて</span></a>
+<a href="https://news.netaful.jp/">ニュースポチ<span class="lbl"> ブログの新着をまとめて</span></a>
+<a href="https://100kin.netaful.jp/">100均ポチ<span class="lbl"> ダイソーの新商品</span></a>
+<a href="https://gacha.netaful.jp/">ガチャポチ<span class="lbl"> ガチャの新作</span></a>
+<a href="https://tenrankai.netaful.jp/">展覧会ポチ<span class="lbl"> 展覧会の会期</span></a>
+</nav>
+<nav class="sites"><span class="lbl">ポチシリーズ一覧：</span>
+<a href="https://pochi.netaful.jp/">ポチフル</a>
+</nav>
+</footer>
+
+</body>
+</html>
