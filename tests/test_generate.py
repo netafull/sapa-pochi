@@ -32,7 +32,9 @@ class GenerateTest(unittest.TestCase):
                 mock.patch.dict(west.COMPANY, {"min_entries": 1}):
             crawl.run(cls.data, "list", crawl.OfflineGetter(F, mods), mods, TODAY, now=NOW, parallel=False,
                       log=lambda m: None)
-        cls.result = gs.generate(cls.data, cls.docs, TODAY, now=NOW)
+        # GA4・広告は空にして生成する(config.json の本番の値にテストが左右されないように)
+        with mock.patch.dict(gs.CONFIG, {"ga_measurement_id": "", "adsense_client_id": "", "adsense_ad_slot": ""}):
+            cls.result = gs.generate(cls.data, cls.docs, TODAY, now=NOW)
 
     @classmethod
     def tearDownClass(cls):
