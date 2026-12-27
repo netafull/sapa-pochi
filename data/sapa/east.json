@@ -55,7 +55,7 @@
     "parking_small": 354
    },
    "list_order": 0,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 132, \"parking_small\": 354}, \"n\": \"蓮田SA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "蓮田SA",
@@ -190,7 +190,7 @@
     "parking_small": 163
    },
    "list_order": 1,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 35, \"parking_small\": 163}, \"n\": \"蓮田SA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "蓮田SA",
@@ -252,7 +252,7 @@
     "parking_small": 114
    },
    "list_order": 2,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 148, \"parking_small\": 114}, \"n\": \"羽生PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "羽生PA",
@@ -315,7 +315,7 @@
     "parking_small": 170
    },
    "list_order": 3,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 92, \"parking_small\": 170}, \"n\": \"羽生PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "羽生PA",
@@ -432,7 +432,7 @@
     "parking_small": 189
    },
    "list_order": 4,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 72, \"parking_small\": 189}, \"n\": \"佐野SA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "佐野SA",
@@ -560,7 +560,7 @@
     "parking_small": 149
    },
    "list_order": 5,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 82, \"parking_small\": 149}, \"n\": \"佐野SA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "佐野SA",
@@ -643,7 +643,7 @@
     "parking_small": 57
    },
    "list_order": 6,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 12, \"parking_small\": 57}, \"n\": \"都賀西方PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "都賀西方PA",
@@ -726,7 +726,7 @@
     "parking_small": 55
    },
    "list_order": 7,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 18, \"parking_small\": 55}, \"n\": \"都賀西方PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "都賀西方PA",
@@ -807,7 +807,7 @@
     "parking_small": 90
    },
    "list_order": 8,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 37, \"parking_small\": 90}, \"n\": \"大谷PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "大谷PA",
@@ -899,7 +899,7 @@
     "parking_small": 116
    },
    "list_order": 9,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 55, \"parking_small\": 116}, \"n\": \"大谷PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "大谷PA",
@@ -994,7 +994,7 @@
     "parking_small": 112
    },
    "list_order": 10,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 70, \"parking_small\": 112}, \"n\": \"上河内SA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "上河内SA",
@@ -1115,7 +1115,7 @@
     "parking_small": 168
    },
    "list_order": 11,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 48, \"parking_small\": 168}, \"n\": \"上河内SA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "上河内SA",
@@ -1197,7 +1197,7 @@
     "parking_small": 46
    },
    "list_order": 12,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 21, \"parking_small\": 46}, \"n\": \"矢板北PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "矢板北PA",
@@ -1279,7 +1279,7 @@
     "parking_small": 34
    },
    "list_order": 13,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 18, \"parking_small\": 34}, \"n\": \"矢板北PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "矢板北PA",
@@ -1367,7 +1367,7 @@
     "parking_small": 21
    },
    "list_order": 14,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 14, \"parking_small\": 21}, \"n\": \"黒磯PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "黒磯PA",
@@ -1454,7 +1454,7 @@
     "parking_small": 22
    },
    "list_order": 15,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 13, \"parking_small\": 22}, \"n\": \"黒磯PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "黒磯PA",
@@ -1554,7 +1554,7 @@
     "parking_small": 95
    },
    "list_order": 16,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 85, \"parking_small\": 95}, \"n\": \"那須高原SA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "那須高原SA",
@@ -1660,7 +1660,7 @@
     "parking_small": 63
    },
    "list_order": 17,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 128, \"parking_small\": 63}, \"n\": \"那須高原SA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "那須高原SA",
@@ -1728,7 +1728,7 @@
     "parking_small": 28
    },
    "list_order": 18,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 19, \"parking_small\": 28}, \"n\": \"阿武隈PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "阿武隈PA",
@@ -1796,7 +1796,7 @@
     "parking_small": 31
    },
    "list_order": 19,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 46, \"parking_small\": 31}, \"n\": \"阿武隈PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "阿武隈PA",
@@ -1874,7 +1874,7 @@
     "parking_small": 26
    },
    "list_order": 20,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": true}, \"parking_large\": 11, \"parking_small\": 26}, \"n\": \"鏡石PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "鏡石PA",
@@ -1952,7 +1952,7 @@
     "parking_small": 26
    },
    "list_order": 21,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 15, \"parking_small\": 26}, \"n\": \"鏡石PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "鏡石PA",
@@ -2044,7 +2044,7 @@
     "parking_small": 35
    },
    "list_order": 22,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 54, \"parking_small\": 35}, \"n\": \"安積PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "安積PA",
@@ -2131,7 +2131,7 @@
     "parking_small": 37
    },
    "list_order": 23,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 106, \"parking_small\": 37}, \"n\": \"安積PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "安積PA",
@@ -2235,7 +2235,7 @@
     "parking_small": 167
    },
    "list_order": 24,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 52, \"parking_small\": 167}, \"n\": \"安達太良SA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "安達太良SA",
@@ -2339,7 +2339,7 @@
     "parking_small": 76
    },
    "list_order": 25,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 58, \"parking_small\": 76}, \"n\": \"安達太良SA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "安達太良SA",
@@ -2421,7 +2421,7 @@
     "parking_small": 47
    },
    "list_order": 26,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 17, \"parking_small\": 47}, \"n\": \"福島松川PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "福島松川PA",
@@ -2503,7 +2503,7 @@
     "parking_small": 50
    },
    "list_order": 27,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 14, \"parking_small\": 50}, \"n\": \"福島松川PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "福島松川PA",
@@ -2571,7 +2571,7 @@
     "parking_small": 34
    },
    "list_order": 28,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 23, \"parking_small\": 34}, \"n\": \"吾妻PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "吾妻PA",
@@ -2642,7 +2642,7 @@
     "parking_small": 46
    },
    "list_order": 29,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": true, \"restaurant\": false, \"shop\": false}, \"parking_large\": 22, \"parking_small\": 46}, \"n\": \"吾妻PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "吾妻PA",
@@ -2746,7 +2746,7 @@
     "parking_small": 105
    },
    "list_order": 30,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 51, \"parking_small\": 105}, \"n\": \"国見SA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "国見SA",
@@ -2874,7 +2874,7 @@
     "parking_small": 110
    },
    "list_order": 31,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 72, \"parking_small\": 110}, \"n\": \"国見SA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "国見SA",
@@ -2943,7 +2943,7 @@
     "parking_small": 13
    },
    "list_order": 32,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 13}, \"n\": \"蔵王PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "蔵王PA",
@@ -3012,7 +3012,7 @@
     "parking_small": 15
    },
    "list_order": 33,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 9, \"parking_small\": 15}, \"n\": \"蔵王PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "蔵王PA",
@@ -3104,7 +3104,7 @@
     "parking_small": 98
    },
    "list_order": 34,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 21, \"parking_small\": 98}, \"n\": \"菅生PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "菅生PA",
@@ -3226,7 +3226,7 @@
     "parking_small": 102
    },
    "list_order": 35,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 23, \"parking_small\": 102}, \"n\": \"菅生PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "菅生PA",
@@ -3296,7 +3296,7 @@
     "parking_small": 26
    },
    "list_order": 36,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 9, \"parking_small\": 26}, \"n\": \"泉PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "泉PA",
@@ -3366,7 +3366,7 @@
     "parking_small": 17
    },
    "list_order": 37,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 34, \"parking_small\": 17}, \"n\": \"泉PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "泉PA",
@@ -3461,7 +3461,7 @@
     "parking_small": 67
    },
    "list_order": 38,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 34, \"parking_small\": 67}, \"n\": \"鶴巣PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "鶴巣PA",
@@ -3552,7 +3552,7 @@
     "parking_small": 122
    },
    "list_order": 39,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 55, \"parking_small\": 122}, \"n\": \"鶴巣PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "鶴巣PA",
@@ -3622,7 +3622,7 @@
     "parking_small": 16
    },
    "list_order": 40,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 26, \"parking_small\": 16}, \"n\": \"三本木PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "三本木PA",
@@ -3692,7 +3692,7 @@
     "parking_small": 21
    },
    "list_order": 41,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 25, \"parking_small\": 21}, \"n\": \"三本木PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "三本木PA",
@@ -3792,7 +3792,7 @@
     "parking_small": 125
    },
    "list_order": 42,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 34, \"parking_small\": 125}, \"n\": \"長者原SA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "長者原SA",
@@ -3891,7 +3891,7 @@
     "parking_small": 95
    },
    "list_order": 43,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 47, \"parking_small\": 95}, \"n\": \"長者原SA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "長者原SA",
@@ -3960,7 +3960,7 @@
     "parking_small": 19
    },
    "list_order": 44,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 23, \"parking_small\": 19}, \"n\": \"志波姫PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "志波姫PA",
@@ -4029,7 +4029,7 @@
     "parking_small": 20
    },
    "list_order": 45,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 20, \"parking_small\": 20}, \"n\": \"志波姫PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "志波姫PA",
@@ -4112,7 +4112,7 @@
     "parking_small": 24
    },
    "list_order": 46,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 30, \"parking_small\": 24}, \"n\": \"金成PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "金成PA",
@@ -4195,7 +4195,7 @@
     "parking_small": 22
    },
    "list_order": 47,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 24, \"parking_small\": 22}, \"n\": \"金成PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "金成PA",
@@ -4264,7 +4264,7 @@
     "parking_small": 16
    },
    "list_order": 48,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 14, \"parking_small\": 16}, \"n\": \"中尊寺PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "中尊寺PA",
@@ -4333,7 +4333,7 @@
     "parking_small": 15
    },
    "list_order": 49,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 14, \"parking_small\": 15}, \"n\": \"中尊寺PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "中尊寺PA",
@@ -4429,7 +4429,7 @@
     "parking_small": 79
    },
    "list_order": 50,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 22, \"parking_small\": 79}, \"n\": \"前沢SA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "前沢SA",
@@ -4530,7 +4530,7 @@
     "parking_small": 79
    },
    "list_order": 51,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 26, \"parking_small\": 79}, \"n\": \"前沢SA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "前沢SA",
@@ -4611,7 +4611,7 @@
     "parking_small": 2
    },
    "list_order": 52,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 27, \"parking_small\": 2}, \"n\": \"北上金ヶ崎PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "北上金ヶ崎PA",
@@ -4692,7 +4692,7 @@
     "parking_small": 8
    },
    "list_order": 53,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 29, \"parking_small\": 8}, \"n\": \"北上金ヶ崎PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "北上金ヶ崎PA",
@@ -4762,7 +4762,7 @@
     "parking_small": 20
    },
    "list_order": 54,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 13, \"parking_small\": 20}, \"n\": \"花巻PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "花巻PA",
@@ -4832,7 +4832,7 @@
     "parking_small": 2
    },
    "list_order": 55,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 22, \"parking_small\": 2}, \"n\": \"花巻PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "花巻PA",
@@ -4928,7 +4928,7 @@
     "parking_small": 113
    },
    "list_order": 56,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 32, \"parking_small\": 113}, \"n\": \"紫波SA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "紫波SA",
@@ -5019,7 +5019,7 @@
     "parking_small": 63
    },
    "list_order": 57,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 50, \"parking_small\": 63}, \"n\": \"紫波SA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "紫波SA",
@@ -5097,7 +5097,7 @@
     "parking_small": 30
    },
    "list_order": 58,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": true}, \"parking_large\": 12, \"parking_small\": 30}, \"n\": \"矢巾PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "矢巾PA",
@@ -5180,7 +5180,7 @@
     "parking_small": 30
    },
    "list_order": 59,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 12, \"parking_small\": 30}, \"n\": \"矢巾PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "矢巾PA",
@@ -5261,7 +5261,7 @@
     "parking_small": 16
    },
    "list_order": 60,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 25, \"parking_small\": 16}, \"n\": \"滝沢PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "滝沢PA",
@@ -5341,7 +5341,7 @@
     "parking_small": 20
    },
    "list_order": 61,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 26, \"parking_small\": 20}, \"n\": \"滝沢PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "滝沢PA",
@@ -5438,7 +5438,7 @@
     "parking_small": 91
    },
    "list_order": 62,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 28, \"parking_small\": 91}, \"n\": \"岩手山SA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "岩手山SA",
@@ -5535,7 +5535,7 @@
     "parking_small": 91
    },
    "list_order": 63,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 36, \"parking_small\": 91}, \"n\": \"岩手山SA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "岩手山SA",
@@ -5604,7 +5604,7 @@
     "parking_small": 10
    },
    "list_order": 64,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 10}, \"n\": \"前森山PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "前森山PA",
@@ -5673,7 +5673,7 @@
     "parking_small": 8
    },
    "list_order": 65,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 11, \"parking_small\": 8}, \"n\": \"前森山PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "前森山PA",
@@ -5742,7 +5742,7 @@
     "parking_small": 14
    },
    "list_order": 66,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 10, \"parking_small\": 14}, \"n\": \"畑PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "畑PA",
@@ -5811,7 +5811,7 @@
     "parking_small": 14
    },
    "list_order": 67,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 10, \"parking_small\": 14}, \"n\": \"畑PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "畑PA",
@@ -5880,7 +5880,7 @@
     "parking_small": 6
    },
    "list_order": 68,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 15, \"parking_small\": 6}, \"n\": \"田山PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "田山PA",
@@ -5949,7 +5949,7 @@
     "parking_small": 9
    },
    "list_order": 69,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 6, \"parking_small\": 9}, \"n\": \"田山PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "田山PA",
@@ -6018,7 +6018,7 @@
     "parking_small": 5
    },
    "list_order": 70,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 13, \"parking_small\": 5}, \"n\": \"湯瀬PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "湯瀬PA",
@@ -6087,7 +6087,7 @@
     "parking_small": 6
    },
    "list_order": 71,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 11, \"parking_small\": 6}, \"n\": \"湯瀬PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "湯瀬PA",
@@ -6178,7 +6178,7 @@
     "parking_small": 70
    },
    "list_order": 72,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 14, \"parking_small\": 70}, \"n\": \"花輪SA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "花輪SA",
@@ -6266,7 +6266,7 @@
     "parking_small": 58
    },
    "list_order": 73,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 16, \"parking_small\": 58}, \"n\": \"花輪SA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "花輪SA",
@@ -6335,7 +6335,7 @@
     "parking_small": 9
    },
    "list_order": 74,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 9}, \"n\": \"小坂PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "小坂PA",
@@ -6404,7 +6404,7 @@
     "parking_small": 9
    },
    "list_order": 75,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 9}, \"n\": \"小坂PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "小坂PA",
@@ -6473,7 +6473,7 @@
     "parking_small": 20
    },
    "list_order": 76,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 15, \"parking_small\": 20}, \"n\": \"阿闍羅PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "阿闍羅PA",
@@ -6542,7 +6542,7 @@
     "parking_small": 20
    },
    "list_order": 77,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 15, \"parking_small\": 20}, \"n\": \"阿闍羅PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "阿闍羅PA",
@@ -6622,7 +6622,7 @@
     "parking_small": 103
    },
    "list_order": 78,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 28, \"parking_small\": 103}, \"n\": \"津軽SA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "津軽SA",
@@ -6702,7 +6702,7 @@
     "parking_small": 131
    },
    "list_order": 79,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 29, \"parking_small\": 131}, \"n\": \"津軽SA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "津軽SA",
@@ -6771,7 +6771,7 @@
     "parking_small": 18
    },
    "list_order": 80,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 16, \"parking_small\": 18}, \"n\": \"高舘PA(上)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "高舘PA",
@@ -6840,7 +6840,7 @@
     "parking_small": 20
    },
    "list_order": 81,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 13, \"parking_small\": 20}, \"n\": \"高舘PA(下)\", \"r\": \"東北自動車道\"}",
    "missing_since": null,
    "name": "高舘PA",
@@ -6906,7 +6906,7 @@
     "parking_small": 50
    },
    "list_order": 82,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 8, \"parking_small\": 50}, \"n\": \"八雲PA(上)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "八雲PA",
@@ -6972,7 +6972,7 @@
     "parking_small": 50
    },
    "list_order": 83,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 8, \"parking_small\": 50}, \"n\": \"八雲PA(下)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "八雲PA",
@@ -7044,7 +7044,7 @@
     "parking_small": 18
    },
    "list_order": 84,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 18}, \"n\": \"静狩PA(上)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "静狩PA",
@@ -7116,7 +7116,7 @@
     "parking_small": 18
    },
    "list_order": 85,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 18}, \"n\": \"静狩PA(下)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "静狩PA",
@@ -7186,7 +7186,7 @@
     "parking_small": 10
    },
    "list_order": 86,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 10}, \"n\": \"豊浦噴火湾PA(上)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "豊浦噴火湾PA",
@@ -7256,7 +7256,7 @@
     "parking_small": 10
    },
    "list_order": 87,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 10}, \"n\": \"豊浦噴火湾PA(下)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "豊浦噴火湾PA",
@@ -7339,7 +7339,7 @@
     "parking_small": 50
    },
    "list_order": 88,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 12, \"parking_small\": 50}, \"n\": \"有珠山SA(上)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "有珠山SA",
@@ -7422,7 +7422,7 @@
     "parking_small": 46
    },
    "list_order": 89,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 7, \"parking_small\": 46}, \"n\": \"有珠山SA(下)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "有珠山SA",
@@ -7492,7 +7492,7 @@
     "parking_small": 7
    },
    "list_order": 90,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 2, \"parking_small\": 7}, \"n\": \"本輪西展望所(上)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "本輪西展望所",
@@ -7562,7 +7562,7 @@
     "parking_small": 22
    },
    "list_order": 91,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 9, \"parking_small\": 22}, \"n\": \"富浦PA(上)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "富浦PA",
@@ -7632,7 +7632,7 @@
     "parking_small": 22
    },
    "list_order": 92,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 9, \"parking_small\": 22}, \"n\": \"富浦PA(下)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "富浦PA",
@@ -7702,7 +7702,7 @@
     "parking_small": 20
    },
    "list_order": 93,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 12, \"parking_small\": 20}, \"n\": \"萩野PA(上)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "萩野PA",
@@ -7772,7 +7772,7 @@
     "parking_small": 20
    },
    "list_order": 94,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 12, \"parking_small\": 20}, \"n\": \"萩野PA(下)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "萩野PA",
@@ -7856,7 +7856,7 @@
     "parking_small": 141
    },
    "list_order": 95,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": true}, \"parking_large\": 32, \"parking_small\": 141}, \"n\": \"樽前SA(上)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "樽前SA",
@@ -7940,7 +7940,7 @@
     "parking_small": 92
    },
    "list_order": 96,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": true}, \"parking_large\": 34, \"parking_small\": 92}, \"n\": \"樽前SA(下)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "樽前SA",
@@ -8010,7 +8010,7 @@
     "parking_small": 25
    },
    "list_order": 97,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 22, \"parking_small\": 25}, \"n\": \"美沢PA(上)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "美沢PA",
@@ -8080,7 +8080,7 @@
     "parking_small": 25
    },
    "list_order": 98,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 22, \"parking_small\": 25}, \"n\": \"美沢PA(下)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "美沢PA",
@@ -8173,7 +8173,7 @@
     "parking_small": 139
    },
    "list_order": 99,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 26, \"parking_small\": 139}, \"n\": \"輪厚PA(上)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "輪厚PA",
@@ -8266,7 +8266,7 @@
     "parking_small": 122
    },
    "list_order": 100,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 26, \"parking_small\": 122}, \"n\": \"輪厚PA(下)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "輪厚PA",
@@ -8348,7 +8348,7 @@
     "parking_small": 38
    },
    "list_order": 101,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": true}, \"parking_large\": 14, \"parking_small\": 38}, \"n\": \"野幌PA(上)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "野幌PA",
@@ -8430,7 +8430,7 @@
     "parking_small": 36
    },
    "list_order": 102,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": true}, \"parking_large\": 14, \"parking_small\": 36}, \"n\": \"野幌PA(下)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "野幌PA",
@@ -8514,7 +8514,7 @@
     "parking_small": 74
    },
    "list_order": 103,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 31, \"parking_small\": 74}, \"n\": \"岩見沢SA(上)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "岩見沢SA",
@@ -8598,7 +8598,7 @@
     "parking_small": 74
    },
    "list_order": 104,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 31, \"parking_small\": 74}, \"n\": \"岩見沢SA(下)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "岩見沢SA",
@@ -8668,7 +8668,7 @@
     "parking_small": 29
    },
    "list_order": 105,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 11, \"parking_small\": 29}, \"n\": \"茶志内PA(上)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "茶志内PA",
@@ -8738,7 +8738,7 @@
     "parking_small": 29
    },
    "list_order": 106,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 11, \"parking_small\": 29}, \"n\": \"茶志内PA(下)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "茶志内PA",
@@ -8825,7 +8825,7 @@
     "parking_small": 86
    },
    "list_order": 107,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 23, \"parking_small\": 86}, \"n\": \"砂川SA(上)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "砂川SA",
@@ -8912,7 +8912,7 @@
     "parking_small": 86
    },
    "list_order": 108,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 23, \"parking_small\": 86}, \"n\": \"砂川SA(下)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "砂川SA",
@@ -8982,7 +8982,7 @@
     "parking_small": 17
    },
    "list_order": 109,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 8, \"parking_small\": 17}, \"n\": \"音江PA(上)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "音江PA",
@@ -9052,7 +9052,7 @@
     "parking_small": 17
    },
    "list_order": 110,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 8, \"parking_small\": 17}, \"n\": \"音江PA(下)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "音江PA",
@@ -9124,7 +9124,7 @@
     "parking_small": 20
    },
    "list_order": 111,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 20}, \"n\": \"比布大雪PA(上)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "比布大雪PA",
@@ -9196,7 +9196,7 @@
     "parking_small": 20
    },
    "list_order": 112,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 20}, \"n\": \"比布大雪PA(下)\", \"r\": \"道央自動車道\"}",
    "missing_since": null,
    "name": "比布大雪PA",
@@ -9281,7 +9281,7 @@
     "parking_small": 12
    },
    "list_order": 113,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": false}, \"parking_large\": 24, \"parking_small\": 12}, \"n\": \"越中境PA(上)\", \"r\": \"北陸自動車道\"}",
    "missing_since": null,
    "name": "越中境PA",
@@ -9365,7 +9365,7 @@
     "parking_small": 12
    },
    "list_order": 114,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": false}, \"parking_large\": 24, \"parking_small\": 12}, \"n\": \"越中境PA(下)\", \"r\": \"北陸自動車道\"}",
    "missing_since": null,
    "name": "越中境PA",
@@ -9440,7 +9440,7 @@
     "parking_small": 12
    },
    "list_order": 115,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 19, \"parking_small\": 12}, \"n\": \"蓮台寺PA(上)\", \"r\": \"北陸自動車道\"}",
    "missing_since": null,
    "name": "蓮台寺PA",
@@ -9520,7 +9520,7 @@
     "parking_small": 12
    },
    "list_order": 116,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 23, \"parking_small\": 12}, \"n\": \"蓮台寺PA(下)\", \"r\": \"北陸自動車道\"}",
    "missing_since": null,
    "name": "蓮台寺PA",
@@ -9606,7 +9606,7 @@
     "parking_small": 54
    },
    "list_order": 117,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 27, \"parking_small\": 54}, \"n\": \"名立谷浜SA(上)\", \"r\": \"北陸自動車道\"}",
    "missing_since": null,
    "name": "名立谷浜SA",
@@ -9692,7 +9692,7 @@
     "parking_small": 54
    },
    "list_order": 118,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 31, \"parking_small\": 54}, \"n\": \"名立谷浜SA(下)\", \"r\": \"北陸自動車道\"}",
    "missing_since": null,
    "name": "名立谷浜SA",
@@ -9762,7 +9762,7 @@
     "parking_small": 24
    },
    "list_order": 119,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 10, \"parking_small\": 24}, \"n\": \"大潟PA(上)\", \"r\": \"北陸自動車道\"}",
    "missing_since": null,
    "name": "大潟PA",
@@ -9832,7 +9832,7 @@
     "parking_small": 24
    },
    "list_order": 120,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 10, \"parking_small\": 24}, \"n\": \"大潟PA(下)\", \"r\": \"北陸自動車道\"}",
    "missing_since": null,
    "name": "大潟PA",
@@ -9925,7 +9925,7 @@
     "parking_small": 92
    },
    "list_order": 121,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 22, \"parking_small\": 92}, \"n\": \"米山SA(上)\", \"r\": \"北陸自動車道\"}",
    "missing_since": null,
    "name": "米山SA",
@@ -10016,7 +10016,7 @@
     "parking_small": 102
    },
    "list_order": 122,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 32, \"parking_small\": 102}, \"n\": \"米山SA(下)\", \"r\": \"北陸自動車道\"}",
    "missing_since": null,
    "name": "米山SA",
@@ -10085,7 +10085,7 @@
     "parking_small": 26
    },
    "list_order": 123,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 15, \"parking_small\": 26}, \"n\": \"刈羽PA(上)\", \"r\": \"北陸自動車道\"}",
    "missing_since": null,
    "name": "刈羽PA",
@@ -10154,7 +10154,7 @@
     "parking_small": 28
    },
    "list_order": 124,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 15, \"parking_small\": 28}, \"n\": \"刈羽PA(下)\", \"r\": \"北陸自動車道\"}",
    "missing_since": null,
    "name": "刈羽PA",
@@ -10237,7 +10237,7 @@
     "parking_small": 12
    },
    "list_order": 125,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 23, \"parking_small\": 12}, \"n\": \"大積PA(上)\", \"r\": \"北陸自動車道\"}",
    "missing_since": null,
    "name": "大積PA",
@@ -10320,7 +10320,7 @@
     "parking_small": 12
    },
    "list_order": 126,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 22, \"parking_small\": 12}, \"n\": \"大積PA(下)\", \"r\": \"北陸自動車道\"}",
    "missing_since": null,
    "name": "大積PA",
@@ -10404,7 +10404,7 @@
     "parking_small": 60
    },
    "list_order": 127,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 23, \"parking_small\": 60}, \"n\": \"栄PA(上)\", \"r\": \"北陸自動車道\"}",
    "missing_since": null,
    "name": "栄PA",
@@ -10488,7 +10488,7 @@
     "parking_small": 68
    },
    "list_order": 128,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 28, \"parking_small\": 68}, \"n\": \"栄PA(下)\", \"r\": \"北陸自動車道\"}",
    "missing_since": null,
    "name": "栄PA",
@@ -10581,7 +10581,7 @@
     "parking_small": 80
    },
    "list_order": 129,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 88, \"parking_small\": 80}, \"n\": \"黒埼PA(上)\", \"r\": \"北陸自動車道\"}",
    "missing_since": null,
    "name": "黒埼PA",
@@ -10675,7 +10675,7 @@
     "parking_small": 137
    },
    "list_order": 130,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 71, \"parking_small\": 137}, \"n\": \"黒埼PA(下)\", \"r\": \"北陸自動車道\"}",
    "missing_since": null,
    "name": "黒埼PA",
@@ -10747,7 +10747,7 @@
     "parking_small": 32
    },
    "list_order": 131,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 34, \"parking_small\": 32}, \"n\": \"豊栄SA(上)\", \"r\": \"日本海東北自動車道\"}",
    "missing_since": null,
    "name": "豊栄SA",
@@ -10824,7 +10824,7 @@
     "parking_small": 32
    },
    "list_order": 132,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 34, \"parking_small\": 32}, \"n\": \"豊栄SA(下)\", \"r\": \"日本海東北自動車道\"}",
    "missing_since": null,
    "name": "豊栄SA",
@@ -10900,7 +10900,7 @@
     "parking_small": 72
    },
    "list_order": 133,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 43, \"parking_small\": 72}, \"n\": \"新倉PA(上)\", \"r\": \"東京外環自動車道\"}",
    "missing_since": null,
    "name": "新倉PA",
@@ -10976,7 +10976,7 @@
     "parking_small": 72
    },
    "list_order": 134,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 43, \"parking_small\": 72}, \"n\": \"新倉PA(下)\", \"r\": \"東京外環自動車道\"}",
    "missing_since": null,
    "name": "新倉PA",
@@ -11064,7 +11064,7 @@
     "parking_small": 77
    },
    "list_order": 135,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 52, \"parking_small\": 77}, \"n\": \"湾岸幕張PA(上)\", \"r\": \"東関東自動車道\"}",
    "missing_since": null,
    "name": "湾岸幕張PA",
@@ -11157,7 +11157,7 @@
     "parking_small": 85
    },
    "list_order": 136,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 52, \"parking_small\": 85}, \"n\": \"湾岸幕張PA(下)\", \"r\": \"東関東自動車道\"}",
    "missing_since": null,
    "name": "湾岸幕張PA",
@@ -11264,7 +11264,7 @@
     "parking_small": 155
    },
    "list_order": 137,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 67, \"parking_small\": 155}, \"n\": \"酒々井PA(上)\", \"r\": \"東関東自動車道\"}",
    "missing_since": null,
    "name": "酒々井PA",
@@ -11381,7 +11381,7 @@
     "parking_small": 162
    },
    "list_order": 138,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 73, \"parking_small\": 162}, \"n\": \"酒々井PA(下)\", \"r\": \"東関東自動車道\"}",
    "missing_since": null,
    "name": "酒々井PA",
@@ -11468,7 +11468,7 @@
     "parking_small": 34
    },
    "list_order": 139,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": true}, \"parking_large\": 28, \"parking_small\": 34}, \"n\": \"大栄PA(上)\", \"r\": \"東関東自動車道\"}",
    "missing_since": null,
    "name": "大栄PA",
@@ -11555,7 +11555,7 @@
     "parking_small": 31
    },
    "list_order": 140,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": true}, \"parking_large\": 28, \"parking_small\": 31}, \"n\": \"大栄PA(下)\", \"r\": \"東関東自動車道\"}",
    "missing_since": null,
    "name": "大栄PA",
@@ -11624,7 +11624,7 @@
     "parking_small": 23
    },
    "list_order": 141,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 12, \"parking_small\": 23}, \"n\": \"佐原PA(上)\", \"r\": \"東関東自動車道\"}",
    "missing_since": null,
    "name": "佐原PA",
@@ -11693,7 +11693,7 @@
     "parking_small": 26
    },
    "list_order": 142,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 12, \"parking_small\": 26}, \"n\": \"佐原PA(下)\", \"r\": \"東関東自動車道\"}",
    "missing_since": null,
    "name": "佐原PA",
@@ -11822,7 +11822,7 @@
     "parking_small": 174
    },
    "list_order": 143,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 32, \"parking_small\": 174}, \"n\": \"市原SA(上)\", \"r\": \"館山自動車道\"}",
    "missing_since": null,
    "name": "市原SA",
@@ -11947,7 +11947,7 @@
     "parking_small": 174
    },
    "list_order": 144,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 34, \"parking_small\": 174}, \"n\": \"市原SA(下)\", \"r\": \"館山自動車道\"}",
    "missing_since": null,
    "name": "市原SA",
@@ -12019,7 +12019,7 @@
     "parking_small": 37
    },
    "list_order": 145,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 10, \"parking_small\": 37}, \"n\": \"君津PA(上)\", \"r\": \"館山自動車道\"}",
    "missing_since": null,
    "name": "君津PA",
@@ -12091,7 +12091,7 @@
     "parking_small": 24
    },
    "list_order": 146,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 8, \"parking_small\": 24}, \"n\": \"君津PA(下)\", \"r\": \"館山自動車道\"}",
    "missing_since": null,
    "name": "君津PA",
@@ -12153,7 +12153,7 @@
     "parking_small": 258
    },
    "list_order": 147,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 99, \"parking_small\": 258}, \"n\": \"守谷SA(上)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "守谷SA",
@@ -12215,7 +12215,7 @@
     "parking_small": 230
    },
    "list_order": 148,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 102, \"parking_small\": 230}, \"n\": \"守谷SA(下)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "守谷SA",
@@ -12296,7 +12296,7 @@
     "parking_small": 56
    },
    "list_order": 149,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 33, \"parking_small\": 56}, \"n\": \"谷田部東PA(上)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "谷田部東PA",
@@ -12377,7 +12377,7 @@
     "parking_small": 55
    },
    "list_order": 150,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 33, \"parking_small\": 55}, \"n\": \"谷田部東PA(下)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "谷田部東PA",
@@ -12462,7 +12462,7 @@
     "parking_small": 53
    },
    "list_order": 151,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": true}, \"parking_large\": 24, \"parking_small\": 53}, \"n\": \"千代田PA(上)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "千代田PA",
@@ -12552,7 +12552,7 @@
     "parking_small": 54
    },
    "list_order": 152,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": true}, \"parking_large\": 25, \"parking_small\": 54}, \"n\": \"千代田PA(下)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "千代田PA",
@@ -12633,7 +12633,7 @@
     "parking_small": 52
    },
    "list_order": 153,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 20, \"parking_small\": 52}, \"n\": \"美野里PA(上)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "美野里PA",
@@ -12714,7 +12714,7 @@
     "parking_small": 52
    },
    "list_order": 154,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 20, \"parking_small\": 52}, \"n\": \"美野里PA(下)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "美野里PA",
@@ -12819,7 +12819,7 @@
     "parking_small": 340
    },
    "list_order": 155,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 62, \"parking_small\": 340}, \"n\": \"友部SA(上)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "友部SA",
@@ -12924,7 +12924,7 @@
     "parking_small": 316
    },
    "list_order": 156,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 62, \"parking_small\": 316}, \"n\": \"友部SA(下)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "友部SA",
@@ -12994,7 +12994,7 @@
     "parking_small": 22
    },
    "list_order": 157,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 10, \"parking_small\": 22}, \"n\": \"田野PA(上)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "田野PA",
@@ -13064,7 +13064,7 @@
     "parking_small": 22
    },
    "list_order": 158,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 10, \"parking_small\": 22}, \"n\": \"田野PA(下)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "田野PA",
@@ -13145,7 +13145,7 @@
     "parking_small": 32
    },
    "list_order": 159,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 28, \"parking_small\": 32}, \"n\": \"東海PA(上)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "東海PA",
@@ -13221,7 +13221,7 @@
     "parking_small": 34
    },
    "list_order": 160,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 22, \"parking_small\": 34}, \"n\": \"東海PA(下)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "東海PA",
@@ -13303,7 +13303,7 @@
     "parking_small": 30
    },
    "list_order": 161,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": true}, \"parking_large\": 11, \"parking_small\": 30}, \"n\": \"日立中央PA(上)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "日立中央PA",
@@ -13384,7 +13384,7 @@
     "parking_small": 30
    },
    "list_order": 162,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": true}, \"parking_large\": 11, \"parking_small\": 30}, \"n\": \"日立中央PA(下)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "日立中央PA",
@@ -13465,7 +13465,7 @@
     "parking_small": 50
    },
    "list_order": 163,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 23, \"parking_small\": 50}, \"n\": \"中郷SA(上)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "中郷SA",
@@ -13546,7 +13546,7 @@
     "parking_small": 50
    },
    "list_order": 164,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 23, \"parking_small\": 50}, \"n\": \"中郷SA(下)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "中郷SA",
@@ -13621,7 +13621,7 @@
     "parking_small": 11
    },
    "list_order": 165,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 14, \"parking_small\": 11}, \"n\": \"関本PA(上)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "関本PA",
@@ -13698,7 +13698,7 @@
     "parking_small": 11
    },
    "list_order": 166,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": true}, \"parking_large\": 14, \"parking_small\": 11}, \"n\": \"関本PA(下)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "関本PA",
@@ -13768,7 +13768,7 @@
     "parking_small": 18
    },
    "list_order": 167,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 12, \"parking_small\": 18}, \"n\": \"湯ノ岳PA(上)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "湯ノ岳PA",
@@ -13838,7 +13838,7 @@
     "parking_small": 18
    },
    "list_order": 168,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 12, \"parking_small\": 18}, \"n\": \"湯ノ岳PA(下)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "湯ノ岳PA",
@@ -13921,7 +13921,7 @@
     "parking_small": 20
    },
    "list_order": 169,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 20, \"parking_small\": 20}, \"n\": \"四倉PA(上)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "四倉PA",
@@ -14004,7 +14004,7 @@
     "parking_small": 20
    },
    "list_order": 170,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 20, \"parking_small\": 20}, \"n\": \"四倉PA(下)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "四倉PA",
@@ -14074,7 +14074,7 @@
     "parking_small": 12
    },
    "list_order": 171,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 13, \"parking_small\": 12}, \"n\": \"ならはPA(上)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "ならはPA",
@@ -14144,7 +14144,7 @@
     "parking_small": 11
    },
    "list_order": 172,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 13, \"parking_small\": 11}, \"n\": \"ならはPA(下)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "ならはPA",
@@ -14213,7 +14213,7 @@
     "parking_small": 34
    },
    "list_order": 173,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": true, \"restaurant\": false, \"shop\": false}, \"parking_large\": 25, \"parking_small\": 34}, \"n\": \"南相馬鹿島SA(上)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "南相馬鹿島SA",
@@ -14280,7 +14280,7 @@
     "parking_small": 34
    },
    "list_order": 174,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": true, \"restaurant\": false, \"shop\": false}, \"parking_large\": 25, \"parking_small\": 34}, \"n\": \"南相馬鹿島SA(下)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "南相馬鹿島SA",
@@ -14350,7 +14350,7 @@
     "parking_small": 17
    },
    "list_order": 175,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 18, \"parking_small\": 17}, \"n\": \"鳥の海PA(上)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "鳥の海PA",
@@ -14420,7 +14420,7 @@
     "parking_small": 27
    },
    "list_order": 176,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 21, \"parking_small\": 27}, \"n\": \"鳥の海PA(下)\", \"r\": \"常磐自動車道\"}",
    "missing_since": null,
    "name": "鳥の海PA",
@@ -14489,7 +14489,7 @@
     "parking_small": 10
    },
    "list_order": 177,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 12, \"parking_small\": 10}, \"n\": \"二戸PA(上)\", \"r\": \"八戸自動車道\"}",
    "missing_since": null,
    "name": "二戸PA",
@@ -14558,7 +14558,7 @@
     "parking_small": 10
    },
    "list_order": 178,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 12, \"parking_small\": 10}, \"n\": \"二戸PA(下)\", \"r\": \"八戸自動車道\"}",
    "missing_since": null,
    "name": "二戸PA",
@@ -14642,7 +14642,7 @@
     "parking_small": 36
    },
    "list_order": 179,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 23, \"parking_small\": 36}, \"n\": \"折爪SA(上)\", \"r\": \"八戸自動車道\"}",
    "missing_since": null,
    "name": "折爪SA",
@@ -14721,7 +14721,7 @@
     "parking_small": 58
    },
    "list_order": 180,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 18, \"parking_small\": 58}, \"n\": \"折爪SA(下)\", \"r\": \"八戸自動車道\"}",
    "missing_since": null,
    "name": "折爪SA",
@@ -14790,7 +14790,7 @@
     "parking_small": 14
    },
    "list_order": 181,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 20, \"parking_small\": 14}, \"n\": \"福地PA(上)\", \"r\": \"八戸自動車道\"}",
    "missing_since": null,
    "name": "福地PA",
@@ -14859,7 +14859,7 @@
     "parking_small": 14
    },
    "list_order": 182,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 20, \"parking_small\": 14}, \"n\": \"福地PA(下)\", \"r\": \"八戸自動車道\"}",
    "missing_since": null,
    "name": "福地PA",
@@ -14940,7 +14940,7 @@
     "parking_small": 28
    },
    "list_order": 183,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 22, \"parking_small\": 28}, \"n\": \"錦秋湖SA(上)\", \"r\": \"秋田自動車道\"}",
    "missing_since": null,
    "name": "錦秋湖SA",
@@ -15021,7 +15021,7 @@
     "parking_small": 30
    },
    "list_order": 184,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 22, \"parking_small\": 30}, \"n\": \"錦秋湖SA(下)\", \"r\": \"秋田自動車道\"}",
    "missing_since": null,
    "name": "錦秋湖SA",
@@ -15090,7 +15090,7 @@
     "parking_small": 10
    },
    "list_order": 185,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 9, \"parking_small\": 10}, \"n\": \"山内PA(上)\", \"r\": \"秋田自動車道\"}",
    "missing_since": null,
    "name": "山内PA",
@@ -15159,7 +15159,7 @@
     "parking_small": 10
    },
    "list_order": 186,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 9, \"parking_small\": 10}, \"n\": \"山内PA(下)\", \"r\": \"秋田自動車道\"}",
    "missing_since": null,
    "name": "山内PA",
@@ -15228,7 +15228,7 @@
     "parking_small": 16
    },
    "list_order": 187,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 14, \"parking_small\": 16}, \"n\": \"大森PA(上)\", \"r\": \"秋田自動車道\"}",
    "missing_since": null,
    "name": "大森PA",
@@ -15297,7 +15297,7 @@
     "parking_small": 16
    },
    "list_order": 188,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 14, \"parking_small\": 16}, \"n\": \"大森PA(下)\", \"r\": \"秋田自動車道\"}",
    "missing_since": null,
    "name": "大森PA",
@@ -15378,7 +15378,7 @@
     "parking_small": 48
    },
    "list_order": 189,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 28, \"parking_small\": 48}, \"n\": \"西仙北SA(上)\", \"r\": \"秋田自動車道\"}",
    "missing_since": null,
    "name": "西仙北SA",
@@ -15464,7 +15464,7 @@
     "parking_small": 42
    },
    "list_order": 190,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": true}, \"parking_large\": 26, \"parking_small\": 42}, \"n\": \"西仙北SA(下)\", \"r\": \"秋田自動車道\"}",
    "missing_since": null,
    "name": "西仙北SA",
@@ -15533,7 +15533,7 @@
     "parking_small": 19
    },
    "list_order": 191,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 6, \"parking_small\": 19}, \"n\": \"太平山PA(上)\", \"r\": \"秋田自動車道\"}",
    "missing_since": null,
    "name": "太平山PA",
@@ -15602,7 +15602,7 @@
     "parking_small": 11
    },
    "list_order": 192,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 6, \"parking_small\": 11}, \"n\": \"太平山PA(下)\", \"r\": \"秋田自動車道\"}",
    "missing_since": null,
    "name": "太平山PA",
@@ -15673,7 +15673,7 @@
     "parking_small": 14
    },
    "list_order": 193,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 10, \"parking_small\": 14}, \"n\": \"八郎湖SA(上)\", \"r\": \"秋田自動車道\"}",
    "missing_since": null,
    "name": "八郎湖SA",
@@ -15744,7 +15744,7 @@
     "parking_small": 14
    },
    "list_order": 194,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 10, \"parking_small\": 14}, \"n\": \"八郎湖SA(下)\", \"r\": \"秋田自動車道\"}",
    "missing_since": null,
    "name": "八郎湖SA",
@@ -15826,7 +15826,7 @@
     "parking_small": 34
    },
    "list_order": 195,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 23, \"parking_small\": 34}, \"n\": \"古関PA(上)\", \"r\": \"山形自動車道\"}",
    "missing_since": null,
    "name": "古関PA",
@@ -15908,7 +15908,7 @@
     "parking_small": 30
    },
    "list_order": 196,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 24, \"parking_small\": 30}, \"n\": \"古関PA(下)\", \"r\": \"山形自動車道\"}",
    "missing_since": null,
    "name": "古関PA",
@@ -15979,7 +15979,7 @@
     "parking_small": 12
    },
    "list_order": 197,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 6, \"parking_small\": 12}, \"n\": \"山形蔵王PA(上)\", \"r\": \"山形自動車道\"}",
    "missing_since": null,
    "name": "山形蔵王PA",
@@ -16050,7 +16050,7 @@
     "parking_small": 20
    },
    "list_order": 198,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 14, \"parking_small\": 20}, \"n\": \"山形蔵王PA(下)\", \"r\": \"山形自動車道\"}",
    "missing_since": null,
    "name": "山形蔵王PA",
@@ -16146,7 +16146,7 @@
     "parking_small": 30
    },
    "list_order": 199,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 23, \"parking_small\": 30}, \"n\": \"寒河江SA(上)\", \"r\": \"山形自動車道\"}",
    "missing_since": null,
    "name": "寒河江SA",
@@ -16242,7 +16242,7 @@
     "parking_small": 30
    },
    "list_order": 200,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 23, \"parking_small\": 30}, \"n\": \"寒河江SA(下)\", \"r\": \"山形自動車道\"}",
    "missing_since": null,
    "name": "寒河江SA",
@@ -16311,7 +16311,7 @@
     "parking_small": 10
    },
    "list_order": 201,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 10}, \"n\": \"月山湖PA(上)\", \"r\": \"山形自動車道\"}",
    "missing_since": null,
    "name": "月山湖PA",
@@ -16380,7 +16380,7 @@
     "parking_small": 15
    },
    "list_order": 202,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 15}, \"n\": \"月山湖PA(下)\", \"r\": \"山形自動車道\"}",
    "missing_since": null,
    "name": "月山湖PA",
@@ -16456,7 +16456,7 @@
     "parking_small": 14
    },
    "list_order": 203,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": true}, \"parking_large\": 8, \"parking_small\": 14}, \"n\": \"櫛引PA(上)\", \"r\": \"山形自動車道\"}",
    "missing_since": null,
    "name": "櫛引PA",
@@ -16527,7 +16527,7 @@
     "parking_small": 10
    },
    "list_order": 204,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 10}, \"n\": \"櫛引PA(下)\", \"r\": \"山形自動車道\"}",
    "missing_since": null,
    "name": "櫛引PA",
@@ -16596,7 +16596,7 @@
     "parking_small": 26
    },
    "list_order": 205,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 10, \"parking_small\": 26}, \"n\": \"差塩PA(上)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "差塩PA",
@@ -16665,7 +16665,7 @@
     "parking_small": 16
    },
    "list_order": 206,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 19, \"parking_small\": 16}, \"n\": \"差塩PA(下)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "差塩PA",
@@ -16747,7 +16747,7 @@
     "parking_small": 30
    },
    "list_order": 207,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 24, \"parking_small\": 30}, \"n\": \"阿武隈高原SA(上)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "阿武隈高原SA",
@@ -16834,7 +16834,7 @@
     "parking_small": 32
    },
    "list_order": 208,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 26, \"parking_small\": 32}, \"n\": \"阿武隈高原SA(下)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "阿武隈高原SA",
@@ -16903,7 +16903,7 @@
     "parking_small": 17
    },
    "list_order": 209,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 15, \"parking_small\": 17}, \"n\": \"三春PA(上)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "三春PA",
@@ -16972,7 +16972,7 @@
     "parking_small": 12
    },
    "list_order": 210,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 17, \"parking_small\": 12}, \"n\": \"三春PA(下)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "三春PA",
@@ -17048,7 +17048,7 @@
     "parking_small": 20
    },
    "list_order": 211,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 38, \"parking_small\": 20}, \"n\": \"五百川PA(上)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "五百川PA",
@@ -17124,7 +17124,7 @@
     "parking_small": 57
    },
    "list_order": 212,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 33, \"parking_small\": 57}, \"n\": \"五百川PA(下)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "五百川PA",
@@ -17211,7 +17211,7 @@
     "parking_small": 70
    },
    "list_order": 213,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 22, \"parking_small\": 70}, \"n\": \"磐梯山SA(上)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "磐梯山SA",
@@ -17298,7 +17298,7 @@
     "parking_small": 58
    },
    "list_order": 214,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 22, \"parking_small\": 58}, \"n\": \"磐梯山SA(下)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "磐梯山SA",
@@ -17368,7 +17368,7 @@
     "parking_small": 10
    },
    "list_order": 215,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 18, \"parking_small\": 10}, \"n\": \"新鶴PA(上)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "新鶴PA",
@@ -17438,7 +17438,7 @@
     "parking_small": 10
    },
    "list_order": 216,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 14, \"parking_small\": 10}, \"n\": \"新鶴PA(下)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "新鶴PA",
@@ -17509,7 +17509,7 @@
     "parking_small": 10
    },
    "list_order": 217,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 12, \"parking_small\": 10}, \"n\": \"西会津PA(上)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "西会津PA",
@@ -17580,7 +17580,7 @@
     "parking_small": 10
    },
    "list_order": 218,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 13, \"parking_small\": 10}, \"n\": \"西会津PA(下)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "西会津PA",
@@ -17649,7 +17649,7 @@
     "parking_small": 10
    },
    "list_order": 219,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 12, \"parking_small\": 10}, \"n\": \"上川PA(上)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "上川PA",
@@ -17718,7 +17718,7 @@
     "parking_small": 10
    },
    "list_order": 220,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 12, \"parking_small\": 10}, \"n\": \"上川PA(下)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "上川PA",
@@ -17801,7 +17801,7 @@
     "parking_small": 48
    },
    "list_order": 221,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 20, \"parking_small\": 48}, \"n\": \"阿賀野川SA(上)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "阿賀野川SA",
@@ -17896,7 +17896,7 @@
     "parking_small": 46
    },
    "list_order": 222,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 21, \"parking_small\": 46}, \"n\": \"阿賀野川SA(下)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "阿賀野川SA",
@@ -17965,7 +17965,7 @@
     "parking_small": 10
    },
    "list_order": 223,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 13, \"parking_small\": 10}, \"n\": \"五泉PA(上)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "五泉PA",
@@ -18034,7 +18034,7 @@
     "parking_small": 10
    },
    "list_order": 224,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 13, \"parking_small\": 10}, \"n\": \"五泉PA(下)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "五泉PA",
@@ -18103,7 +18103,7 @@
     "parking_small": 10
    },
    "list_order": 225,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 8, \"parking_small\": 10}, \"n\": \"新潟PA(上)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "新潟PA",
@@ -18172,7 +18172,7 @@
     "parking_small": 10
    },
    "list_order": 226,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 8, \"parking_small\": 10}, \"n\": \"新潟PA(下)\", \"r\": \"磐越自動車道\"}",
    "missing_since": null,
    "name": "新潟PA",
@@ -18242,7 +18242,7 @@
     "parking_small": 15
    },
    "list_order": 227,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 15}, \"n\": \"山形PA(上)\", \"r\": \"東北中央自動車道\"}",
    "missing_since": null,
    "name": "山形PA",
@@ -18312,7 +18312,7 @@
     "parking_small": 15
    },
    "list_order": 228,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 15}, \"n\": \"山形PA(下)\", \"r\": \"東北中央自動車道\"}",
    "missing_since": null,
    "name": "山形PA",
@@ -18381,7 +18381,7 @@
     "parking_small": 16
    },
    "list_order": 229,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 16}, \"n\": \"南陽PA(上)\", \"r\": \"東北中央自動車道\"}",
    "missing_since": null,
    "name": "南陽PA",
@@ -18450,7 +18450,7 @@
     "parking_small": 16
    },
    "list_order": 230,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 16}, \"n\": \"南陽PA(下)\", \"r\": \"東北中央自動車道\"}",
    "missing_since": null,
    "name": "南陽PA",
@@ -18529,7 +18529,7 @@
     "parking_small": 35
    },
    "list_order": 231,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 36, \"parking_small\": 35}, \"n\": \"波志江PA(西行き)\", \"r\": \"北関東自動車道\"}",
    "missing_since": null,
    "name": "波志江PA",
@@ -18608,7 +18608,7 @@
     "parking_small": 37
    },
    "list_order": 232,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 36, \"parking_small\": 37}, \"n\": \"波志江PA(東行き)\", \"r\": \"北関東自動車道\"}",
    "missing_since": null,
    "name": "波志江PA",
@@ -18693,7 +18693,7 @@
     "parking_small": 62
    },
    "list_order": 233,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 44, \"parking_small\": 62}, \"n\": \"太田強戸PA(西行き)\", \"r\": \"北関東自動車道\"}",
    "missing_since": null,
    "name": "太田強戸PA",
@@ -18778,7 +18778,7 @@
     "parking_small": 62
    },
    "list_order": 234,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 44, \"parking_small\": 62}, \"n\": \"太田強戸PA(東行き)\", \"r\": \"北関東自動車道\"}",
    "missing_since": null,
    "name": "太田強戸PA",
@@ -18848,7 +18848,7 @@
     "parking_small": 20
    },
    "list_order": 235,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 17, \"parking_small\": 20}, \"n\": \"出流原PA(西行き)\", \"r\": \"北関東自動車道\"}",
    "missing_since": null,
    "name": "出流原PA",
@@ -18918,7 +18918,7 @@
     "parking_small": 20
    },
    "list_order": 236,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 17, \"parking_small\": 20}, \"n\": \"出流原PA(東行き)\", \"r\": \"北関東自動車道\"}",
    "missing_since": null,
    "name": "出流原PA",
@@ -18989,7 +18989,7 @@
     "parking_small": 36
    },
    "list_order": 237,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 19, \"parking_small\": 36}, \"n\": \"壬生PA(西行き)\", \"r\": \"北関東自動車道\"}",
    "missing_since": null,
    "name": "壬生PA",
@@ -19060,7 +19060,7 @@
     "parking_small": 42
    },
    "list_order": 238,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 19, \"parking_small\": 42}, \"n\": \"壬生PA(東行き)\", \"r\": \"北関東自動車道\"}",
    "missing_since": null,
    "name": "壬生PA",
@@ -19146,7 +19146,7 @@
     "parking_small": 36
    },
    "list_order": 239,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 21, \"parking_small\": 36}, \"n\": \"笠間PA(西行き)\", \"r\": \"北関東自動車道\"}",
    "missing_since": null,
    "name": "笠間PA",
@@ -19232,7 +19232,7 @@
     "parking_small": 36
    },
    "list_order": 240,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 21, \"parking_small\": 36}, \"n\": \"笠間PA(東行き)\", \"r\": \"北関東自動車道\"}",
    "missing_since": null,
    "name": "笠間PA",
@@ -19309,7 +19309,7 @@
     "parking_small": 55
    },
    "list_order": 241,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": true}, \"parking_large\": 9, \"parking_small\": 55}, \"n\": \"金山PA(上)\", \"r\": \"札樽自動車道\"}",
    "missing_since": null,
    "name": "金山PA",
@@ -19388,7 +19388,7 @@
     "parking_small": 36
    },
    "list_order": 242,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": true}, \"parking_large\": 6, \"parking_small\": 36}, \"n\": \"金山PA(下)\", \"r\": \"札樽自動車道\"}",
    "missing_since": null,
    "name": "金山PA",
@@ -19458,7 +19458,7 @@
     "parking_small": 10
    },
    "list_order": 243,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 10}, \"n\": \"キウスPA(上)\", \"r\": \"道東自動車道\"}",
    "missing_since": null,
    "name": "キウスPA",
@@ -19528,7 +19528,7 @@
     "parking_small": 10
    },
    "list_order": 244,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 10}, \"n\": \"キウスPA(下)\", \"r\": \"道東自動車道\"}",
    "missing_since": null,
    "name": "キウスPA",
@@ -19603,7 +19603,7 @@
     "parking_small": 34
    },
    "list_order": 245,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": true, \"restaurant\": false, \"shop\": false}, \"parking_large\": 8, \"parking_small\": 34}, \"n\": \"由仁PA(上)\", \"r\": \"道東自動車道\"}",
    "missing_since": null,
    "name": "由仁PA",
@@ -19678,7 +19678,7 @@
     "parking_small": 34
    },
    "list_order": 246,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": true, \"restaurant\": false, \"shop\": false}, \"parking_large\": 8, \"parking_small\": 34}, \"n\": \"由仁PA(下)\", \"r\": \"道東自動車道\"}",
    "missing_since": null,
    "name": "由仁PA",
@@ -19750,7 +19750,7 @@
     "parking_small": 18
    },
    "list_order": 247,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 11, \"parking_small\": 18}, \"n\": \"十勝平原SA(上)\", \"r\": \"道東自動車道\"}",
    "missing_since": null,
    "name": "十勝平原SA",
@@ -19822,7 +19822,7 @@
     "parking_small": 29
    },
    "list_order": 248,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 11, \"parking_small\": 29}, \"n\": \"十勝平原SA(下)\", \"r\": \"道東自動車道\"}",
    "missing_since": null,
    "name": "十勝平原SA",
@@ -19892,7 +19892,7 @@
     "parking_small": 10
    },
    "list_order": 249,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 10}, \"n\": \"長流枝PA(上)\", \"r\": \"道東自動車道\"}",
    "missing_since": null,
    "name": "長流枝PA",
@@ -19962,7 +19962,7 @@
     "parking_small": 10
    },
    "list_order": 250,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 10}, \"n\": \"長流枝PA(下)\", \"r\": \"道東自動車道\"}",
    "missing_since": null,
    "name": "長流枝PA",
@@ -20034,7 +20034,7 @@
     "parking_small": 34
    },
    "list_order": 251,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 9, \"parking_small\": 34}, \"n\": \"占冠PA(上)\", \"r\": \"道東自動車道\"}",
    "missing_since": null,
    "name": "占冠PA",
@@ -20106,7 +20106,7 @@
     "parking_small": 39
    },
    "list_order": 252,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 9, \"parking_small\": 39}, \"n\": \"占冠PA(下)\", \"r\": \"道東自動車道\"}",
    "missing_since": null,
    "name": "占冠PA",
@@ -20169,7 +20169,7 @@
     "parking_small": 200
    },
    "list_order": 253,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 103, \"parking_small\": 200}, \"n\": \"三芳PA(上)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "三芳PA",
@@ -20274,7 +20274,7 @@
     "parking_small": 152
    },
    "list_order": 254,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 112, \"parking_small\": 152}, \"n\": \"三芳PA(下)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "三芳PA",
@@ -20393,7 +20393,7 @@
     "parking_small": 325
    },
    "list_order": 255,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 87, \"parking_small\": 325}, \"n\": \"高坂SA(上)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "高坂SA",
@@ -20513,7 +20513,7 @@
     "parking_small": 267
    },
    "list_order": 256,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 102, \"parking_small\": 267}, \"n\": \"高坂SA(下)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "高坂SA",
@@ -20590,7 +20590,7 @@
     "parking_small": 66
    },
    "list_order": 257,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 25, \"parking_small\": 66}, \"n\": \"嵐山PA(上)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "嵐山PA",
@@ -20667,7 +20667,7 @@
     "parking_small": 52
    },
    "list_order": 258,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 16, \"parking_small\": 52}, \"n\": \"嵐山PA(下)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "嵐山PA",
@@ -20761,7 +20761,7 @@
     "parking_small": 76
    },
    "list_order": 259,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 47, \"parking_small\": 76}, \"n\": \"寄居PA(上)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "寄居PA",
@@ -20843,7 +20843,7 @@
     "parking_small": 95
    },
    "list_order": 260,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 38, \"parking_small\": 95}, \"n\": \"寄居PA(下)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "寄居PA",
@@ -20998,7 +20998,7 @@
     "parking_small": 305
    },
    "list_order": 261,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 48, \"parking_small\": 305}, \"n\": \"上里SA(上)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "上里SA",
@@ -21109,7 +21109,7 @@
     "parking_small": 195
    },
    "list_order": 262,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 90, \"parking_small\": 195}, \"n\": \"上里SA(下)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "上里SA",
@@ -21190,7 +21190,7 @@
     "parking_small": 34
    },
    "list_order": 263,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 20, \"parking_small\": 34}, \"n\": \"駒寄PA(上)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "駒寄PA",
@@ -21279,7 +21279,7 @@
     "parking_small": 46
    },
    "list_order": 264,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 13, \"parking_small\": 46}, \"n\": \"駒寄PA(下)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "駒寄PA",
@@ -21348,7 +21348,7 @@
     "parking_small": 13
    },
    "list_order": 265,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 13}, \"n\": \"赤城PA(上)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "赤城PA",
@@ -21417,7 +21417,7 @@
     "parking_small": 12
    },
    "list_order": 266,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 12}, \"n\": \"赤城PA(下)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "赤城PA",
@@ -21537,7 +21537,7 @@
     "parking_small": 205
    },
    "list_order": 267,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 25, \"parking_small\": 205}, \"n\": \"赤城高原SA(上)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "赤城高原SA",
@@ -21636,7 +21636,7 @@
     "parking_small": 216
    },
    "list_order": 268,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 24, \"parking_small\": 216}, \"n\": \"赤城高原SA(下)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "赤城高原SA",
@@ -21705,7 +21705,7 @@
     "parking_small": 25
    },
    "list_order": 269,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 25}, \"n\": \"下牧PA(上)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "下牧PA",
@@ -21774,7 +21774,7 @@
     "parking_small": 160
    },
    "list_order": 270,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 11, \"parking_small\": 160}, \"n\": \"下牧PA(下)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "下牧PA",
@@ -21857,7 +21857,7 @@
     "parking_small": 29
    },
    "list_order": 271,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 34, \"parking_small\": 29}, \"n\": \"谷川岳PA(上)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "谷川岳PA",
@@ -21939,7 +21939,7 @@
     "parking_small": 42
    },
    "list_order": 272,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 23, \"parking_small\": 42}, \"n\": \"谷川岳PA(下)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "谷川岳PA",
@@ -22008,7 +22008,7 @@
     "parking_small": 25
    },
    "list_order": 273,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 10, \"parking_small\": 25}, \"n\": \"土樽PA(上)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "土樽PA",
@@ -22077,7 +22077,7 @@
     "parking_small": 22
    },
    "list_order": 274,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 13, \"parking_small\": 22}, \"n\": \"土樽PA(下)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "土樽PA",
@@ -22156,7 +22156,7 @@
     "parking_small": 22
    },
    "list_order": 275,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 28, \"parking_small\": 22}, \"n\": \"塩沢石打SA(上)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "塩沢石打SA",
@@ -22242,7 +22242,7 @@
     "parking_small": 60
    },
    "list_order": 276,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 29, \"parking_small\": 60}, \"n\": \"塩沢石打SA(下)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "塩沢石打SA",
@@ -22312,7 +22312,7 @@
     "parking_small": 20
    },
    "list_order": 277,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 7, \"parking_small\": 20}, \"n\": \"大和PA(上)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "大和PA",
@@ -22382,7 +22382,7 @@
     "parking_small": 12
    },
    "list_order": 278,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 10, \"parking_small\": 12}, \"n\": \"大和PA(下)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "大和PA",
@@ -22451,7 +22451,7 @@
     "parking_small": 16
    },
    "list_order": 279,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 12, \"parking_small\": 16}, \"n\": \"堀之内PA(上)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "堀之内PA",
@@ -22520,7 +22520,7 @@
     "parking_small": 19
    },
    "list_order": 280,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 12, \"parking_small\": 19}, \"n\": \"堀之内PA(下)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "堀之内PA",
@@ -22617,7 +22617,7 @@
     "parking_small": 90
    },
    "list_order": 281,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 20, \"parking_small\": 90}, \"n\": \"越後川口SA(上)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "越後川口SA",
@@ -22719,7 +22719,7 @@
     "parking_small": 64
    },
    "list_order": 282,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 24, \"parking_small\": 64}, \"n\": \"越後川口SA(下)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "越後川口SA",
@@ -22802,7 +22802,7 @@
     "parking_small": 26
    },
    "list_order": 283,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": false}, \"parking_large\": 16, \"parking_small\": 26}, \"n\": \"山谷PA(上)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "山谷PA",
@@ -22885,7 +22885,7 @@
     "parking_small": 30
    },
    "list_order": 284,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": false}, \"parking_large\": 13, \"parking_small\": 30}, \"n\": \"山谷PA(下)\", \"r\": \"関越自動車道\"}",
    "missing_since": null,
    "name": "山谷PA",
@@ -22948,7 +22948,7 @@
     "parking_small": 159
    },
    "list_order": 285,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 20, \"parking_small\": 159}, \"n\": \"藤岡PA(上)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "藤岡PA",
@@ -23029,7 +23029,7 @@
     "parking_small": 44
    },
    "list_order": 286,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 30, \"parking_small\": 44}, \"n\": \"甘楽PA(上)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "甘楽PA",
@@ -23108,7 +23108,7 @@
     "parking_small": 44
    },
    "list_order": 287,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 40, \"parking_small\": 44}, \"n\": \"甘楽PA(下)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "甘楽PA",
@@ -23226,7 +23226,7 @@
     "parking_small": 291
    },
    "list_order": 288,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 48, \"parking_small\": 291}, \"n\": \"横川SA(上)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "横川SA",
@@ -23335,7 +23335,7 @@
     "parking_small": 260
    },
    "list_order": 289,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 44, \"parking_small\": 260}, \"n\": \"横川SA(下)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "横川SA",
@@ -23415,7 +23415,7 @@
     "parking_small": 22
    },
    "list_order": 290,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 40, \"parking_small\": 22}, \"n\": \"佐久平PA(上)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "佐久平PA",
@@ -23500,7 +23500,7 @@
     "parking_small": 21
    },
    "list_order": 291,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 41, \"parking_small\": 21}, \"n\": \"佐久平PA(下)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "佐久平PA",
@@ -23596,7 +23596,7 @@
     "parking_small": 79
    },
    "list_order": 292,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 49, \"parking_small\": 79}, \"n\": \"東部湯の丸SA(上)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "東部湯の丸SA",
@@ -23692,7 +23692,7 @@
     "parking_small": 79
    },
    "list_order": 293,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 52, \"parking_small\": 79}, \"n\": \"東部湯の丸SA(下)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "東部湯の丸SA",
@@ -23768,7 +23768,7 @@
     "parking_small": 26
    },
    "list_order": 294,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 40, \"parking_small\": 26}, \"n\": \"千曲川さかきPA(上)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "千曲川さかきPA",
@@ -23843,7 +23843,7 @@
     "parking_small": 26
    },
    "list_order": 295,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 40, \"parking_small\": 26}, \"n\": \"千曲川さかきPA(下)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "千曲川さかきPA",
@@ -23932,7 +23932,7 @@
     "parking_small": 114
    },
    "list_order": 296,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 32, \"parking_small\": 114}, \"n\": \"松代PA(上)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "松代PA",
@@ -24011,7 +24011,7 @@
     "parking_small": 110
    },
    "list_order": 297,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 29, \"parking_small\": 110}, \"n\": \"松代PA(下)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "松代PA",
@@ -24094,7 +24094,7 @@
     "parking_small": 24
    },
    "list_order": 298,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 16, \"parking_small\": 24}, \"n\": \"小布施PA(上)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "小布施PA",
@@ -24177,7 +24177,7 @@
     "parking_small": 23
    },
    "list_order": 299,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 16, \"parking_small\": 23}, \"n\": \"小布施PA(下)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "小布施PA",
@@ -24246,7 +24246,7 @@
     "parking_small": 10
    },
    "list_order": 300,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 8, \"parking_small\": 10}, \"n\": \"黒姫野尻湖PA(上)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "黒姫野尻湖PA",
@@ -24315,7 +24315,7 @@
     "parking_small": 10
    },
    "list_order": 301,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 8, \"parking_small\": 10}, \"n\": \"黒姫野尻湖PA(下)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "黒姫野尻湖PA",
@@ -24399,7 +24399,7 @@
     "parking_small": 40
    },
    "list_order": 302,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 22, \"parking_small\": 40}, \"n\": \"妙高SA(上)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "妙高SA",
@@ -24483,7 +24483,7 @@
     "parking_small": 36
    },
    "list_order": 303,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 30, \"parking_small\": 36}, \"n\": \"妙高SA(下)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "妙高SA",
@@ -24553,7 +24553,7 @@
     "parking_small": 59
    },
    "list_order": 304,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 24, \"parking_small\": 59}, \"n\": \"新井PA(上)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "新井PA",
@@ -24623,7 +24623,7 @@
     "parking_small": 48
    },
    "list_order": 305,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 28, \"parking_small\": 48}, \"n\": \"新井PA(下)\", \"r\": \"上信越自動車道\"}",
    "missing_since": null,
    "name": "新井PA",
@@ -24692,7 +24692,7 @@
     "parking_small": 42
    },
    "list_order": 306,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 22, \"parking_small\": 42}, \"n\": \"筑北PA(上)\", \"r\": \"長野自動車道\"}",
    "missing_since": null,
    "name": "筑北PA",
@@ -24761,7 +24761,7 @@
     "parking_small": 42
    },
    "list_order": 307,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 22, \"parking_small\": 42}, \"n\": \"筑北PA(下)\", \"r\": \"長野自動車道\"}",
    "missing_since": null,
    "name": "筑北PA",
@@ -24846,7 +24846,7 @@
     "parking_small": 110
    },
    "list_order": 308,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 29, \"parking_small\": 110}, \"n\": \"姨捨SA(上)\", \"r\": \"長野自動車道\"}",
    "missing_since": null,
    "name": "姨捨SA",
@@ -24935,7 +24935,7 @@
     "parking_small": 118
    },
    "list_order": 309,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 32, \"parking_small\": 118}, \"n\": \"姨捨SA(下)\", \"r\": \"長野自動車道\"}",
    "missing_since": null,
    "name": "姨捨SA",
@@ -25021,7 +25021,7 @@
     "parking_small": 100
    },
    "list_order": 310,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 20, \"parking_small\": 100}, \"n\": \"野呂PA(上)\", \"r\": \"千葉東金道路\"}",
    "missing_since": null,
    "name": "野呂PA",
@@ -25107,7 +25107,7 @@
     "parking_small": 98
    },
    "list_order": 311,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 20, \"parking_small\": 98}, \"n\": \"野呂PA(下)\", \"r\": \"千葉東金道路\"}",
    "missing_since": null,
    "name": "野呂PA",
@@ -25193,7 +25193,7 @@
     "parking_small": 94
    },
    "list_order": 312,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 25, \"parking_small\": 94}, \"n\": \"京葉市川PA(下)\", \"r\": \"京葉道路\"}",
    "missing_since": null,
    "name": "京葉市川PA",
@@ -25256,7 +25256,7 @@
     "parking_small": 238
    },
    "list_order": 313,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 54, \"parking_small\": 238}, \"n\": \"幕張PA(上)\", \"r\": \"京葉道路\"}",
    "missing_since": null,
    "name": "幕張PA",
@@ -25319,7 +25319,7 @@
     "parking_small": 186
    },
    "list_order": 314,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 82, \"parking_small\": 186}, \"n\": \"幕張PA(下)\", \"r\": \"京葉道路\"}",
    "missing_since": null,
    "name": "幕張PA",
@@ -25515,7 +25515,7 @@
     "parking_small": 191
    },
    "list_order": 315,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 41, \"parking_small\": 191}, \"n\": \"海ほたるPA(上)\", \"r\": \"東京湾アクアライン\"}",
    "missing_since": null,
    "name": "海ほたるPA",
@@ -25711,7 +25711,7 @@
     "parking_small": 191
    },
    "list_order": 316,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 51, \"parking_small\": 191}, \"n\": \"海ほたるPA(下)\", \"r\": \"東京湾アクアライン\"}",
    "missing_since": null,
    "name": "海ほたるPA",
@@ -25803,7 +25803,7 @@
     "parking_small": 70
    },
    "list_order": 317,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": true}, \"parking_large\": 55, \"parking_small\": 70}, \"n\": \"狭山PA(内回り)\", \"r\": \"圏央道\"}",
    "missing_since": null,
    "name": "狭山PA",
@@ -25884,7 +25884,7 @@
     "parking_small": 59
    },
    "list_order": 318,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 65, \"parking_small\": 59}, \"n\": \"狭山PA(外回り)\", \"r\": \"圏央道\"}",
    "missing_since": null,
    "name": "狭山PA",
@@ -25976,7 +25976,7 @@
     "parking_small": 86
    },
    "list_order": 319,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 52, \"parking_small\": 86}, \"n\": \"菖蒲PA(内回り)\", \"r\": \"圏央道\"}",
    "missing_since": null,
    "name": "菖蒲PA",
@@ -26068,7 +26068,7 @@
     "parking_small": 88
    },
    "list_order": 320,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": true, \"restaurant\": true, \"shop\": true}, \"parking_large\": 51, \"parking_small\": 88}, \"n\": \"菖蒲PA(外回り)\", \"r\": \"圏央道\"}",
    "missing_since": null,
    "name": "菖蒲PA",
@@ -26139,7 +26139,7 @@
     "parking_small": 51
    },
    "list_order": 321,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 38, \"parking_small\": 51}, \"n\": \"坂東PA(内回り)\", \"r\": \"圏央道\"}",
    "missing_since": null,
    "name": "坂東PA",
@@ -26222,7 +26222,7 @@
     "parking_small": 39
    },
    "list_order": 322,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 33, \"parking_small\": 39}, \"n\": \"坂東PA(外回り)\", \"r\": \"圏央道\"}",
    "missing_since": null,
    "name": "坂東PA",
@@ -26293,7 +26293,7 @@
     "parking_small": 24
    },
    "list_order": 323,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 18, \"parking_small\": 24}, \"n\": \"江戸崎PA(内回り)\", \"r\": \"圏央道\"}",
    "missing_since": null,
    "name": "江戸崎PA",
@@ -26364,7 +26364,7 @@
     "parking_small": 24
    },
    "list_order": 324,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": true, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 18, \"parking_small\": 24}, \"n\": \"江戸崎PA(外回り)\", \"r\": \"圏央道\"}",
    "missing_since": null,
    "name": "江戸崎PA",
@@ -26427,7 +26427,7 @@
     "parking_small": 23
    },
    "list_order": 325,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 6, \"parking_small\": 23}, \"n\": \"高滝湖PA(内回り)\", \"r\": \"圏央道\"}",
    "missing_since": null,
    "name": "高滝湖PA",
@@ -26490,7 +26490,7 @@
     "parking_small": 24
    },
    "list_order": 326,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": false, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 6, \"parking_small\": 24}, \"n\": \"高滝湖PA(外回り)\", \"r\": \"圏央道\"}",
    "missing_since": null,
    "name": "高滝湖PA",
@@ -26578,7 +26578,7 @@
     "parking_small": 163
    },
    "list_order": 327,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 38, \"parking_small\": 163}, \"n\": \"都筑PA(上)\", \"r\": \"第三京浜道路\"}",
    "missing_since": null,
    "name": "都筑PA",
@@ -26659,7 +26659,7 @@
     "parking_small": 97
    },
    "list_order": 328,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 21, \"parking_small\": 97}, \"n\": \"保土ヶ谷PA(下)\", \"r\": \"第三京浜道路\"}",
    "missing_since": null,
    "name": "保土ヶ谷PA",
@@ -26734,7 +26734,7 @@
     "parking_small": 9
    },
    "list_order": 329,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": true, \"shop\": false}, \"parking_large\": 1, \"parking_small\": 9}, \"n\": \"戸塚PA(上)\", \"r\": \"横浜新道\"}",
    "missing_since": null,
    "name": "戸塚PA",
@@ -26810,7 +26810,7 @@
     "parking_small": 12
    },
    "list_order": 330,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": false, \"gs\": false, \"restaurant\": false, \"shop\": false}, \"parking_large\": 3, \"parking_small\": 12}, \"n\": \"戸塚PA(下)\", \"r\": \"横浜新道\"}",
    "missing_since": null,
    "name": "戸塚PA",
@@ -26897,7 +26897,7 @@
     "parking_small": 72
    },
    "list_order": 331,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 17, \"parking_small\": 72}, \"n\": \"横須賀PA(上)\", \"r\": \"横浜横須賀道路\"}",
    "missing_since": null,
    "name": "横須賀PA",
@@ -26979,7 +26979,7 @@
     "parking_small": 72
    },
    "list_order": 332,
-   "list_seen": "2026-12-25",
+   "list_seen": "2026-12-28",
    "list_sig": "{\"l\": {\"flags\": {\"aed\": true, \"ev\": true, \"gs\": false, \"restaurant\": true, \"shop\": true}, \"parking_large\": 17, \"parking_small\": 72}, \"n\": \"横須賀PA(下)\", \"r\": \"横浜横須賀道路\"}",
    "missing_since": null,
    "name": "横須賀PA",
@@ -26990,5 +26990,5 @@
    "source_url": "https://www.driveplaza.com/sapa/5007/5007036/2/shisetsu_service.html"
   }
  },
- "updated": "2026-12-25"
+ "updated": "2026-12-28"
 }

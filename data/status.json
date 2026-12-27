@@ -4,22 +4,23 @@
    "active_pages": 216,
    "fail_streak": 0,
    "last_list_count": 216,
-   "last_ok": "2026-12-25T16:18:19+09:00"
+   "last_ok": "2026-12-28T06:10:09+09:00"
   },
   "east": {
    "active_pages": 333,
    "fail_streak": 0,
    "last_list_count": 333,
-   "last_ok": "2026-12-25T16:18:19+09:00"
+   "last_ok": "2026-12-28T06:10:09+09:00"
   },
   "west": {
    "active_pages": 310,
    "fail_streak": 0,
    "last_list_count": 310,
-   "last_ok": "2026-12-25T16:18:19+09:00"
+   "last_ok": "2026-12-28T06:10:09+09:00"
   }
  },
  "runs": {
-  "detail": "2026-12-25T16:18:19+09:00"
+  "detail": "2026-12-25T16:18:19+09:00",
+  "list": "2026-12-28T06:10:09+09:00"
  }
 }
