@@ -104,7 +104,7 @@ python3 -m http.server 8000 -d docs                                     # http:/
 
 ## 運用で後から入れる値
 
-- `config.json` の `ga_measurement_id`・`adsense_client_id`・`adsense_ad_slot`（空の間はタグも開示文も出ない）。
+- `config.json` の `ga_measurement_id`・`adsense_client_id`・`adsense_ad_slot`（空の間はタグも開示文も出ない。2026-12-27 に3つとも設定）。
 - ロゴ・favicon・OGP は `docs/assets/` に `logo.png`・`favicon.png`・`apple-touch-icon.png`・`ogp.jpg` を置く（2026-12-27 作成。アイコンは #66727F、サイトの文字と線は、リンクだと分かるように青みを足した濃いめの #3F5873）。
 - 通知は GitHub Secrets の `NTFY_TOPIC`（未設定なら何もしない）。一時停止はリポジトリ変数 `NTFY_PAUSED=true`。
 - Cloud Scheduler（`sapa-pochi-list` 週1・`sapa-pochi-detail` 月1）・DNS（`sapa.netaful.jp` → `netafull.github.io`）・Pages・GSC・ポチフル連携（sites.json・各サイトのフッター・ローテーター）は所有者側の作業。
