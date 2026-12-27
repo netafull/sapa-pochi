@@ -1027,7 +1027,7 @@
      "wifi": true
     },
     "gs": {
-     "brand": "apollostation/太陽鉱油 セルフサービス方式",
+     "brand": "apollostation/太陽鉱油",
      "hours": "24時間"
     },
     "parking": {
@@ -1486,7 +1486,7 @@
      "wifi": true
     },
     "gs": {
-     "brand": "ENEOS/ENEOSウイング セルフサービス方式",
+     "brand": "ENEOS/ENEOSウイング",
      "hours": "24時間"
     },
     "parking": {
@@ -2673,7 +2673,7 @@
      "wifi": true
     },
     "gs": {
-     "brand": "ENEOS セルフサービス方式",
+     "brand": "ENEOS",
      "hours": "24時間"
     },
     "parking": {
@@ -2776,7 +2776,7 @@
      "wifi": true
     },
     "gs": {
-     "brand": "ENEOS セルフサービス方式",
+     "brand": "ENEOS",
      "hours": "24時間"
     },
     "parking": {
@@ -3489,7 +3489,7 @@
      "wifi": true
     },
     "gs": {
-     "brand": "ENEOS セルフサービス方式",
+     "brand": "ENEOS",
      "hours": "24時間"
     },
     "parking": {
@@ -6115,7 +6115,7 @@
      "wifi": true
     },
     "gs": {
-     "brand": "ENEOS/宇佐美 セルフサービス方式",
+     "brand": "ENEOS/宇佐美",
      "hours": "8:00〜20:00"
     },
     "parking": {
@@ -11724,7 +11724,7 @@
      "wifi": true
     },
     "gs": {
-     "brand": "apollostation/宇佐美 セルフサービス方式",
+     "brand": "apollostation/宇佐美",
      "hours": "24時間"
     },
     "parking": {
@@ -11854,7 +11854,7 @@
      "wifi": true
     },
     "gs": {
-     "brand": "apollostation/宇佐美 セルフサービス方式",
+     "brand": "apollostation/宇佐美",
      "hours": "7:00〜22:00"
     },
     "parking": {
@@ -13412,7 +13412,7 @@
      "wifi": true
     },
     "gs": {
-     "brand": "ENEOS セルフサービス方式",
+     "brand": "ENEOS",
      "hours": "24時間"
     },
     "parking": {
@@ -14170,7 +14170,7 @@
      "smart_ic": true
     },
     "gs": {
-     "brand": "apollostation/エネクスフリート セルフサービス",
+     "brand": "apollostation/エネクスフリート",
      "hours": "24時間"
     },
     "parking": {
@@ -14238,7 +14238,7 @@
      "smart_ic": true
     },
     "gs": {
-     "brand": "出光興産(シェル)/エネクスフリート セルフサービス方式",
+     "brand": "出光興産(シェル)/エネクスフリート",
      "hours": "24時間"
     },
     "parking": {
@@ -18635,7 +18635,7 @@
      "wifi": true
     },
     "gs": {
-     "brand": "ENEOS/エネクスフリート セルフサービス方式",
+     "brand": "ENEOS/エネクスフリート",
      "hours": "24時間"
     },
     "parking": {
@@ -18720,7 +18720,7 @@
      "wifi": true
     },
     "gs": {
-     "brand": "ENEOS/エネクスフリート セルフサービス方式",
+     "brand": "ENEOS/エネクスフリート",
      "hours": "24時間"
     },
     "parking": {
@@ -19088,7 +19088,7 @@
      "wifi": true
     },
     "gs": {
-     "brand": "ENEOS セルフサービス方式",
+     "brand": "ENEOS",
      "hours": "24時間"
     },
     "parking": {
@@ -19174,7 +19174,7 @@
      "wifi": true
     },
     "gs": {
-     "brand": "ENEOS セルフサービス方式",
+     "brand": "ENEOS",
      "hours": "24時間"
     },
     "parking": {
@@ -20305,7 +20305,7 @@
      "wifi": true
     },
     "gs": {
-     "brand": "apollostation/宇佐美 セルフサービス方式",
+     "brand": "apollostation/宇佐美",
      "hours": "24時間"
     },
     "parking": {
@@ -21568,7 +21568,7 @@
      "wifi": true
     },
     "gs": {
-     "brand": "ENEOS/ENEOSウイング セルフサービス方式",
+     "brand": "ENEOS/ENEOSウイング",
      "hours": "24時間"
     },
     "parking": {
@@ -23528,7 +23528,7 @@
      "wifi": true
     },
     "gs": {
-     "brand": "ENEOS セルフサービス方式",
+     "brand": "ENEOS",
      "hours": "24時間"
     },
     "parking": {

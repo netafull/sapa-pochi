@@ -177,5 +177,46 @@ class GenerateTest(unittest.TestCase):
         self.assertEqual(missing, set())
 
 
+class FixPointsTest(unittest.TestCase):
+    """2026-12-27 検収指摘の3点(同名施設の区別・駐車台数の折り返し)。setUpClass は使わない。"""
+
+    @staticmethod
+    def _fac(key, name, dirs, road_slug="seisho-bypass"):
+        return {"key": key, "name": name, "road_slug": road_slug,
+                "sides": [{"dir_label": d, "detail": {}} for d in dirs]}
+
+    def test_same_name_single_direction_gets_label(self):
+        facs = [self._fac("c180", "西湘PA", ["上り"]), self._fac("c181", "西湘PA", ["下り"]),
+                self._fac("c1", "足柄SA", ["上り", "下り"]), self._fac("x", "西湘PA", ["上り"], road_slug="other")]
+        gs.disambiguate_names(facs)
+        self.assertEqual([f["name"] for f in facs], ["西湘PA（上り）", "西湘PA（下り）", "足柄SA", "西湘PA"])
+
+    def test_real_data_titles_unique(self):
+        stores = gs.load_all(ROOT / "data")
+        slugs = json.loads((ROOT / "data" / "slugs.json").read_text(encoding="utf-8"))
+        gs.COMPANIES.clear()
+        for mod in gs.load_companies():
+            gs.COMPANIES[mod.COMPANY["slug"]] = dict(mod.COMPANY)
+        facs = gs.build_facilities(stores, slugs)
+        names = {f["key"]: f["name"] for f in facs}
+        self.assertEqual((names["c180"], names["c181"]), ("西湘PA（上り）", "西湘PA（下り）"))
+        self.assertEqual({f["path"] for f in facs if f["key"] in ("c180", "c181")},
+                         {"seisho-bypass/seisho-pa/", "seisho-bypass/seisho-kudari-pa/"})  # URL は変えない
+        titles = [(f["road_slug"], f["name"]) for f in facs]
+        self.assertEqual(len(titles), len(set(titles)))
+
+    def test_real_data_no_self_service_brand(self):
+        d = json.loads((ROOT / "data" / "sapa" / "east.json").read_text(encoding="utf-8"))
+        brands = [((v.get("detail") or {}).get("gs") or {}).get("brand") or "" for v in d["pages"].values()]
+        self.assertFalse([b for b in brands if "セルフ" in b])
+
+    def test_parking_cell_does_not_break_inside_item(self):
+        rec = {"detail": {"parking": {"large": 61, "small": 72}}}
+        self.assertEqual(gs.parking_short_html(rec),
+                         '<span class="nw">大型61</span>・<span class="nw">小型72</span>')
+        self.assertIn("table.list .nw { white-space: nowrap; }", Path(gs.__file__).read_text(encoding="utf-8"))
+        self.assertEqual(gs.parking_short_html({"detail": {"parking": {}}}), '<span class="nw">未確認</span>')
+
+
 if __name__ == "__main__":
     unittest.main()

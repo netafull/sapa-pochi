@@ -125,6 +125,27 @@ class EastTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             east.parse_detail("<html><body>メンテナンス中</body></html>", self.pages[0])
 
+    def test_gs_brand_drops_self_service(self):
+        # 「セルフサービス方式」は給油方式で銘柄ではない(30文字で途切れた「セルフサービス」も外す)
+        cases = {
+            "ENEOS セルフサービス方式": "ENEOS",
+            "apollostation／宇佐美 セルフサービス方式": "apollostation/宇佐美",
+            "出光興産(シェル)/エネクスフリート セルフサービス方式": "出光興産(シェル)/エネクスフリート",
+            "apollostation/エネクスフリート セルフサービス": "apollostation/エネクスフリート",
+            "apollostation/宇佐美": "apollostation/宇佐美",
+            "ENEOS/ENEOSウイング": "ENEOS/ENEOSウイング",
+        }
+        for src, want in cases.items():
+            self.assertEqual(east.gs_brand_text(src), want, src)
+        # 保存ページの施設案内の先頭に、給油の欄(公式の形)を差し込んで読む
+        gs_sec = ('<h3 class="ttl-facility"><img src="icon_shisetsu_green_03.png">給油</h3>'
+                  '<h4 class="facilityName">ENEOS/宇佐美 セルフサービス方式</h4><p>24時間</p>')
+        html = read("east-1400036-1.html").replace('<div class="box-information">',
+                                                    '<div class="box-information">' + gs_sec, 1)
+        p = next(p for p in self.pages if p["page_id"] == "1400036-1")
+        d = east.parse_detail(html, p)
+        self.assertEqual(d["gs"]["brand"], "ENEOS/宇佐美")
+
 
 class CentralTest(unittest.TestCase):
     def setUp(self):
