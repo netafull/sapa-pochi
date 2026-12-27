@@ -120,6 +120,7 @@ table.list { width: 100%; border-collapse: collapse; font-size: 13px; }
 table.list th, table.list td { border-bottom: 1px solid var(--line); text-align: left; padding: 7px 8px; vertical-align: top; }
 table.list th { color: var(--muted); font-weight: 500; white-space: nowrap; background: var(--bg); }
 table.list td.d { white-space: nowrap; }
+table.list .nw { white-space: nowrap; }
 table.list a { color: var(--accent); text-decoration: none; }
 .detail { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; margin-top: 12px; }
 .detail h1 { font-size: 21px; line-height: 1.45; }
@@ -432,7 +433,23 @@ def build_facilities(stores: dict[str, dict], slugs: dict[str, str]) -> list[dic
             "checked": max((s.get("checked") or "") for s in sides) or None,
         })
     out.sort(key=lambda f: (road_order(f["road"]), f["road"], COMPANIES.get(f["company"], {}).get("order", 9), f["order"]))
+    disambiguate_names(out)
     return out
+
+
+def disambiguate_names(facs: list[dict]) -> None:
+    """同じ路線に同じ名前の施設が複数あるとき(上り・下りが別の施設キーになっている西湘PAなど)、
+    片方向だけの施設は名前に「（上り）」「（下り）」を付けて区別する。URL(path)は変えない。"""
+    by: dict[tuple[str, str], list[dict]] = defaultdict(list)
+    for f in facs:
+        by[(f["road_slug"], f["name"])].append(f)
+    for group in by.values():
+        if len(group) < 2:
+            continue
+        for f in group:
+            labels = {side_label(s) for s in f["sides"]}
+            if len(labels) == 1 and (lab := labels.pop()):
+                f["name"] = f"{f['name']}（{lab}）"
 
 
 def roads_of(facs: list[dict]) -> list[tuple[str, str, list[dict]]]:
@@ -474,6 +491,15 @@ def parking_short(rec: dict) -> str:
     return f"大型{num(p.get('large'))}・小型{num(p.get('small'))}"
 
 
+def parking_short_html(rec: dict) -> str:
+    """一覧表用。「大型61」「小型72」をそれぞれ折り返さない塊にする(スマホで「大型／61」と割れないように)。"""
+    p = side_parking(rec)
+    if p.get("large") is None and p.get("small") is None:
+        return '<span class="nw">未確認</span>'
+    return (f'<span class="nw">大型{esc(num(p.get("large")))}</span>・'
+            f'<span class="nw">小型{esc(num(p.get("small")))}</span>')
+
+
 def side_label(rec: dict) -> str:
     det = rec.get("detail") or {}
     lab = det.get("dir_label") or rec.get("dir_label") or ""
@@ -490,7 +516,7 @@ def render_fac_table(facs: list[dict], show_road: bool = False) -> str:
         return '<p class="empty">該当するSA・PAはありません。</p>'
     trs = []
     for f in facs:
-        park = "<br>".join(f"{esc(side_label(s))}：{esc(parking_short(s))}" for s in f["sides"])
+        park = "<br>".join(f"{esc(side_label(s))}：{parking_short_html(s)}" for s in f["sides"])
         road = f'<td>{esc(f["road"])}</td>' if show_road else ""
         trs.append(f'<tr><td><a href="/{esc(f["path"])}">{esc(f["name"])}</a>{chips(f["flags"])}</td>{road}'
                    f'<td>{esc("・".join(f["prefs"]))}</td><td>{park}</td></tr>')

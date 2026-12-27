@@ -151,7 +151,7 @@ def parse_detail(html_text: str, page: dict) -> dict:
                 # 給油の欄の最初の項目がGS(見出しが銘柄「apollostation／宇佐美」)。洗車機などの後続の項目は飛ばす
                 if out["gs"] is None and (gs_brand(name) or "ガスステーション" in name or "GS" in name):
                     flags["gs"] = True
-                    out["gs"] = {"brand": name[:30] if gs_brand(name) else None, "hours": hours}
+                    out["gs"] = {"brand": gs_brand_text(name) if gs_brand(name) else None, "hours": hours}
                 continue
             if cat_icon == "04" or "EV" in name or "充電" in name or "給電" in name:
                 flags["ev"] = True
@@ -170,6 +170,17 @@ def parse_detail(html_text: str, page: dict) -> dict:
     if out["address"] is None and out["parking"]["large"] is None and out["parking"]["small"] is None:
         raise ValueError("住所も駐車台数も読めません")
     return out
+
+
+SELF_SERVICE_RE = re.compile(r"[\s/／]*セルフ(?:サービス)?(?:方式)?(?:\s*給油)?\s*$")
+
+
+def gs_brand_text(name: str) -> str | None:
+    """GSの見出し(「ENEOS／宇佐美 セルフサービス方式」など)から銘柄の部分だけを返す。
+    「セルフサービス方式」は給油方式で銘柄ではないので外す。30文字で切ると末尾が「セルフサービス」で
+    途切れることがあるため、外してから切る。"""
+    brand = SELF_SERVICE_RE.sub("", nfkc(name or "")).strip()
+    return brand[:30] or None
 
 
 def _flag_from_name(name: str, flags: dict) -> None:
